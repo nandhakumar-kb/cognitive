@@ -1414,7 +1414,10 @@
                                                 <p class="text-xs font-semibold text-green-700">Click Start!</p>
                                             </div>
                                         </div>
-                                        <input type="text" placeholder="Name" class="w-full p-1 mb-1 border rounded text-slate-800"><input type="text" placeholder="Email" class="w-full p-1 mb-1 border rounded text-slate-800"><input type="text" placeholder="Address" class="w-full p-1 mb-1 border rounded text-slate-800"><button id="cl-complex-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button>
+                                        <input type="text" placeholder="Name" class="w-full p-1 mb-1 border rounded text-slate-800">
+                                        <input type="text" placeholder="Email" class="w-full p-1 mb-1 border rounded text-slate-800">
+                                        <input type="text" placeholder="Phone" class="w-full p-1 mb-1 border rounded text-slate-800">
+                                        <button id="cl-complex-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button>
                                     </div>
                                     <button id="start-cl-complex" class="mt-2 w-full bg-green-600 text-white font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
                                     <p id="cl-complex-result" class="font-bold text-center h-4 text-sm mt-1 text-slate-800"></p>
@@ -1428,8 +1431,9 @@
                                                 <p class="text-xs font-semibold text-green-700">Click Start!</p>
                                             </div>
                                         </div>
-                                        <div id="cl-simple-step1"><p class="text-center text-slate-600 mb-1 font-medium text-sm">Step 1/2</p><input type="text" placeholder="Name" class="w-full p-1 mb-1 border rounded text-slate-800"><input type="text" placeholder="Email" class="w-full p-1 mb-1 border rounded text-slate-800"><button id="cl-simple-next" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Next</button></div>
-                                        <div id="cl-simple-step2" class="hidden"><p class="text-center text-slate-600 mb-1 font-medium text-sm">Step 2/2</p><input type="text" placeholder="Address" class="w-full p-1 mb-1 border rounded text-slate-800"><button id="cl-simple-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button></div>
+                                        <input type="text" placeholder="Name" class="w-full p-1 mb-1 border rounded text-slate-800">
+                                        <input type="text" placeholder="Email" class="w-full p-1 mb-1 border rounded text-slate-800">
+                                        <button id="cl-simple-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button>
                                     </div>
                                     <button id="start-cl-simple" class="mt-2 w-full bg-green-600 text-white font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
                                     <p id="cl-simple-result" class="font-bold text-center h-4 text-sm mt-1 text-slate-800"></p>
@@ -1565,22 +1569,72 @@
                         </div>
                         
                         <!-- Completion Certificate -->
-                        <div id="completion-certificate" class="hidden mt-8 p-6 bg-white/10 backdrop-blur-sm rounded-xl border border-white/20">
-                            <h4 class="text-xl font-bold mb-4">🎓 Certificate of Completion</h4>
-                            <p class="text-indigo-100 mb-4">Congratulations! You've mastered the fundamentals of cognitive models in UX design.</p>
-                            <div class="bg-white/20 rounded-lg p-4 mb-4">
-                                <p class="text-sm text-indigo-100">This certifies that you have successfully completed:</p>
-                                <ul class="text-sm text-white mt-2 space-y-1">
-                                    <li>✅ Mental Models Challenge</li>
-                                    <li>✅ Cognitive Load Assessment</li>
-                                    <li>✅ GOMS Efficiency Test</li>
-                                    <li>✅ Fitts's Law Practice</li>
-                                    <li>✅ Hick's Law Experiment</li>
-                                </ul>
+                        <div id="completion-certificate" class="hidden mt-8">
+                            <div class="bg-white rounded-2xl p-8 shadow-2xl border-4 border-indigo-200 relative overflow-hidden max-w-2xl mx-auto">
+                                <!-- Decorative corner elements -->
+                                <div class="absolute top-0 left-0 w-16 h-16 bg-gradient-to-br from-indigo-200 to-purple-200 rounded-br-full"></div>
+                                <div class="absolute top-0 right-0 w-16 h-16 bg-gradient-to-bl from-indigo-200 to-purple-200 rounded-bl-full"></div>
+                                <div class="absolute bottom-0 left-0 w-16 h-16 bg-gradient-to-tr from-indigo-200 to-purple-200 rounded-tr-full"></div>
+                                <div class="absolute bottom-0 right-0 w-16 h-16 bg-gradient-to-tl from-indigo-200 to-purple-200 rounded-tl-full"></div>
+                                
+                                <!-- Certificate content -->
+                                <div class="relative z-10 text-center">
+                                    <div class="mb-4">
+                                        <div class="text-6xl mb-2">🎓</div>
+                                        <h4 class="text-3xl font-bold text-slate-800 mb-2">Certificate of Completion</h4>
+                                        <div class="w-24 h-1 bg-gradient-to-r from-indigo-500 to-purple-500 mx-auto mb-4"></div>
+                                    </div>
+                                    
+                                    <p class="text-lg text-slate-600 mb-6 italic">This certifies that you have successfully completed</p>
+                                    
+                                    <div class="bg-gradient-to-r from-indigo-50 to-purple-50 rounded-xl p-6 border-2 border-indigo-100 mb-6">
+                                        <h5 class="text-xl font-bold text-slate-800 mb-4">Cognitive Models in UX Design</h5>
+                                        <div class="grid grid-cols-1 gap-2 text-slate-700">
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">Mental Models Challenge</span>
+                                            </div>
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">Cognitive Load Assessment</span>
+                                            </div>
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">GOMS Efficiency Test</span>
+                                            </div>
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">Fitts's Law Practice</span>
+                                            </div>
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">Hick's Law Experiment</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    
+                                    <p class="text-slate-600 mb-6">Demonstrating mastery of fundamental cognitive principles in user experience design</p>
+                                    
+                                    <!-- Date and signature area -->
+                                    <div class="flex justify-between items-end mb-6 pt-4 border-t border-slate-200">
+                                        <div class="text-left">
+                                            <p class="text-sm text-slate-500">Date of Completion</p>
+                                            <p class="text-slate-700 font-semibold" id="completion-date"></p>
+                                        </div>
+                                        <div class="text-right">
+                                            <p class="text-sm text-slate-500">Verified by</p>
+                                            <p class="text-slate-700 font-semibold">NK UX Academy</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <button id="download-certificate" class="bg-gradient-to-r from-indigo-600 to-purple-600 text-white font-bold py-3 px-8 rounded-xl hover:from-indigo-700 hover:to-purple-700 transition-all duration-300 shadow-lg hover:shadow-xl transform hover:scale-105">
+                                        📄 Download Certificate
+                                    </button>
+                                </div>
+                                
+                                <!-- Decorative border pattern -->
+                                <div class="absolute inset-2 border-2 border-dashed border-indigo-200 rounded-xl pointer-events-none"></div>
                             </div>
-                            <button id="download-certificate" class="bg-white text-indigo-600 font-bold py-2 px-6 rounded-lg hover:bg-indigo-50 transition-colors">
-                                📄 Download Certificate
-                            </button>
                         </div>
                     </div>
                 </div>
@@ -1732,6 +1786,14 @@
             if (certificate) {
                 certificate.classList.remove('hidden');
                 certificate.classList.add('fade-in-up', 'visible');
+                
+                // Set completion date
+                const dateElement = document.getElementById('completion-date');
+                if (dateElement) {
+                    const today = new Date();
+                    const options = { year: 'numeric', month: 'long', day: 'numeric' };
+                    dateElement.textContent = today.toLocaleDateString('en-US', options);
+                }
             }
         }
 
@@ -1898,18 +1960,33 @@
                     b.classList.remove('bg-green-200'); 
                 });
                 container.classList.add('opacity-50', 'pointer-events-none');
+                
+                // Show the overlay instructions again
+                const overlay = container.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'flex';
+                }
+                
                 resultEl.textContent = '';
                 resultEl.style.color = 'inherit';
                 startBtn.disabled = false;
+                startBtn.style.display = 'block'; // Show the start button again
             }
 
             startBtn.addEventListener('click', () => {
                 itemAdded = false;
                 buttons.forEach(b => { b.disabled = true; b.classList.remove('bg-green-200'); });
                 container.classList.remove('opacity-50', 'pointer-events-none');
+                
+                // Hide the overlay instructions
+                const overlay = container.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'none';
+                }
+                
                 resultEl.textContent = 'Add an item, then checkout...';
                 resultEl.style.color = 'inherit';
-                startBtn.disabled = true;
+                startBtn.style.display = 'none'; // Hide the start button
                 startTime = performance.now();
                 container.querySelector('[data-task="add"]').disabled = false;
             });
@@ -1959,7 +2036,7 @@
             let startTime = performance.now();
             resultEl.textContent = 'Fill out the form...';
             resultEl.style.color = 'inherit';
-            startBtn.disabled = true;
+            startBtn.style.display = 'none'; // Hide the start button
             
             const timerInterval = setInterval(() => {
                 const elapsed = ((performance.now() - startTime) / 1000).toFixed(1);
@@ -1972,7 +2049,29 @@
                     const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
                     resultEl.textContent = `Completed in ${timeTaken}s!`;
                     resultEl.style.color = 'green';
-                    startBtn.disabled = false;
+                    
+                    // Show start button again after 3 seconds
+                    setTimeout(() => {
+                        startBtn.style.display = 'block';
+                        startBtn.disabled = false;
+                        
+                        // Reset the form state and show overlay again
+                        if (gameType === 'complex') {
+                            const form = document.getElementById('cl-complex-form');
+                            form.classList.add('opacity-50', 'pointer-events-none');
+                            const overlay = form.querySelector('.absolute.inset-0');
+                            if (overlay) {
+                                overlay.style.display = 'flex';
+                            }
+                        } else if (gameType === 'simple') {
+                            const form = document.getElementById('cl-simple-container');
+                            form.classList.add('opacity-50', 'pointer-events-none');
+                            const overlay = form.querySelector('.absolute.inset-0');
+                            if (overlay) {
+                                overlay.style.display = 'flex';
+                            }
+                        }
+                    }, 3000);
                     
                     // Save performance data
                     if (gameType === 'complex') {
@@ -1991,6 +2090,13 @@
         startCLComplexBtn.addEventListener('click', () => {
             const form = document.getElementById('cl-complex-form');
             form.classList.remove('opacity-50', 'pointer-events-none');
+            
+            // Hide the overlay instructions
+            const overlay = form.querySelector('.absolute.inset-0');
+            if (overlay) {
+                overlay.style.display = 'none';
+            }
+            
             const timer = runCLTimer(clComplexResult, startCLComplexBtn, 'complex');
             const submitBtn = document.getElementById('cl-complex-submit');
             submitBtn.disabled = false;
@@ -2000,15 +2106,16 @@
         startCLSimpleBtn.addEventListener('click', () => {
             const form = document.getElementById('cl-simple-container');
             form.classList.remove('opacity-50', 'pointer-events-none');
+            
+            // Hide the overlay instructions
+            const overlay = form.querySelector('.absolute.inset-0');
+            if (overlay) {
+                overlay.style.display = 'none';
+            }
+            
             const timer = runCLTimer(clSimpleResult, startCLSimpleBtn, 'simple');
-            const nextBtn = document.getElementById('cl-simple-next');
             const submitBtn = document.getElementById('cl-simple-submit');
-            nextBtn.disabled = false;
-            nextBtn.addEventListener('click', () => {
-                document.getElementById('cl-simple-step1').classList.add('hidden');
-                document.getElementById('cl-simple-step2').classList.remove('hidden');
-                submitBtn.disabled = false;
-            });
+            submitBtn.disabled = false;
             submitBtn.addEventListener('click', timer.stop, { once: true });
         });
 
@@ -2022,11 +2129,24 @@
             let startTime;
 
             startBtn.addEventListener('click', () => {
+                const flowContainer = document.getElementById(flowId);
+                const stepsContainer = flowContainer.querySelector('.space-y-2.relative');
+                
                 steps.forEach(s => { s.disabled = true; s.classList.remove('bg-green-200'); });
                 currentStep = 0;
                 resultEl.textContent = 'Go!';
                 resultEl.style.color = 'inherit';
-                startBtn.disabled = true;
+                startBtn.style.display = 'none'; // Hide the start button
+                
+                // Remove opacity and enable pointer events
+                stepsContainer.classList.remove('opacity-50', 'pointer-events-none');
+                
+                // Hide the overlay instructions
+                const overlay = stepsContainer.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'none';
+                }
+                
                 steps[0].disabled = false;
                 startTime = performance.now();
                 timer = setInterval(() => {
@@ -2046,7 +2166,30 @@
                         const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
                         resultEl.textContent = `Done in ${timeTaken}s!`;
                         resultEl.style.color = 'green';
-                        startBtn.disabled = false;
+                        
+                        // Show start button again after 3 seconds
+                        setTimeout(() => {
+                            const flowContainer = document.getElementById(flowId);
+                            const stepsContainer = flowContainer.querySelector('.space-y-2.relative');
+                            
+                            startBtn.style.display = 'block';
+                            startBtn.disabled = false;
+                            
+                            // Reset the container state
+                            stepsContainer.classList.add('opacity-50', 'pointer-events-none');
+                            
+                            // Show the overlay instructions again
+                            const overlay = stepsContainer.querySelector('.absolute.inset-0');
+                            if (overlay) {
+                                overlay.style.display = 'flex';
+                            }
+                            
+                            // Reset step states
+                            steps.forEach(s => { 
+                                s.disabled = true; 
+                                s.classList.remove('bg-green-200'); 
+                            });
+                        }, 3000);
                         
                         // Save performance data and track completion
                         if (stepsClass === 'goms-a-step') {
@@ -2088,9 +2231,16 @@
                 result.textContent = 'Click the target 5 times!';
                 result.style.color = 'inherit';
                 target.classList.remove('hidden');
+                
+                // Hide the overlay instructions
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'none';
+                }
+                
                 moveTarget();
                 startTime = performance.now();
-                startBtn.disabled = true;
+                startBtn.style.display = 'none'; // Hide the start button
             });
 
             target.addEventListener('click', () => {
@@ -2100,7 +2250,18 @@
                     result.textContent = `5 clicks in ${timeTaken}s!`;
                     result.style.color = 'green';
                     target.classList.add('hidden');
-                    startBtn.disabled = false;
+                    
+                    // Show start button again after 3 seconds
+                    setTimeout(() => {
+                        startBtn.style.display = 'block';
+                        startBtn.disabled = false;
+                        
+                        // Show the overlay instructions again
+                        const overlay = area.querySelector('.absolute.inset-0');
+                        if (overlay) {
+                            overlay.style.display = 'flex';
+                        }
+                    }, 3000);
                     
                     // Save performance data
                     if (size === 20) {
@@ -2156,7 +2317,16 @@
         }
 
         function startHicksTimer(list, resultEl, startBtn) {
-            startBtn.disabled = true;
+            startBtn.style.display = 'none'; // Hide the start button
+            
+            // Hide the overlay instructions
+            const overlay = list.parentElement.querySelector('.absolute.inset-0');
+            if (overlay) overlay.style.display = 'none';
+            
+            // Enable the list by removing opacity and enabling pointer events
+            list.style.opacity = '1';
+            list.style.pointerEvents = 'auto';
+            
             hicksStartTime = performance.now();
             list.querySelectorAll('button').forEach(btn => btn.disabled = false);
             resultEl.textContent = 'Finding...';
@@ -2186,7 +2356,20 @@
                     }
                     list.querySelectorAll('button').forEach(btn => btn.disabled = true);
                     list.removeEventListener('click', clickHandler);
-                    startBtn.disabled = false;
+                    
+                    // Reset list appearance
+                    list.style.opacity = '0.5';
+                    list.style.pointerEvents = 'none';
+                    
+                    // Show start button again after 3 seconds
+                    setTimeout(() => {
+                        startBtn.style.display = 'block';
+                        startBtn.disabled = false;
+                        
+                        // Show the overlay instructions again
+                        const overlay = list.parentElement.querySelector('.absolute.inset-0');
+                        if (overlay) overlay.style.display = 'flex';
+                    }, 3000);
                 }
             }
             
