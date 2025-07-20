@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Means to an End: The UI/UX Journey</title>
+    <title>Cognitive UX</title>
     <script src="https://cdn.tailwindcss.com"></script>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -1542,7 +1542,7 @@
             <div class="container mx-auto px-8 md:px-12">
                 <div class="text-center mb-16">
                     <h2 class="text-4xl md:text-5xl font-extrabold mb-6 text-slate-800">Key Cognitive Models & Frameworks <span class="pop-icon inline-block ml-2">🛠️</span></h2>
-                    <p class="text-xl text-slate-600 max-w-3xl mx-auto">Six essential cognitive models that every UX designer should understand and apply in their work.</p>
+                    <p class="text-xl text-slate-600 max-w-3xl mx-auto">Thirteen essential cognitive models that every UX designer should understand and apply in their work.</p>
                 </div>
                 <div class="space-y-16 mt-12">
                     <!-- Model: Mental Models -->
@@ -1831,281 +1831,891 @@
                             </div>
                         </div>
                     </div>
-                    <!-- Model: Fitts’s Law -->
-                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
-                         <div class="group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2 order-last md:order-first">
-                            <!-- Enhanced Gradient Border with Animation -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-sky-400 via-cyan-500 to-blue-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
-                            
-                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-sky-100">
-                                <div class="text-center mb-6">
-                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🎯 Button Size Comparison</h4>
-                                    <p class="text-sm text-slate-600">Which is easier to click?</p>
-                                </div>
-                                
-                                <div class="flex space-x-6 justify-center">
-                                    <!-- Small Button -->
-                                    <div class="text-center group/small">
-                                        <div class="w-32 bg-white rounded-xl shadow-lg p-4 border border-red-200 hover:border-red-400 transition-colors">
-                                            <div class="p-2">
-                                                <div class="bg-red-100 h-16 rounded mb-2"></div>
-                                                <p class="text-xs font-bold text-slate-700">Product A</p>
-                                                <p class="text-xs text-slate-500">₹99</p>
-                                            </div>
-                                            <button class="text-xs bg-red-200 text-red-600 p-1 px-2 rounded hover:bg-red-300 transition-colors">Buy</button>
-                                            <div class="mt-2">
-                                                <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full font-bold">❌ Hard to Click</span>
-                                            </div>
-                                        </div>
-                                        <div class="mt-2">
-                                            <span class="text-xs bg-red-200 text-red-800 px-3 py-1 rounded-full font-bold">🐌 Slow: 1.2s</span>
-                                        </div>
-                                    </div>
-                                    
-                                    <!-- Large Button -->
-                                    <div class="text-center group/large">
-                                        <div class="w-32 bg-white rounded-xl shadow-2xl p-4 border-2 border-green-400 hover:border-green-500 transition-colors">
-                                            <div class="p-2">
-                                                <div class="bg-green-100 h-16 rounded mb-2"></div>
-                                                <p class="text-xs font-bold text-slate-700">Product B</p>
-                                                <p class="text-xs text-slate-500">₹99</p>
-                                            </div>
-                                            <button class="w-full bg-green-600 text-white font-bold py-3 px-2 rounded-lg hover:bg-green-700 transition-all transform hover:scale-105">
-                                                Buy Now
-                                            </button>
-                                            <div class="mt-2">
-                                                <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full font-bold">✅ Easy to Click</span>
-                                            </div>
-                                        </div>
-                                        <div class="mt-2">
-                                            <span class="text-xs bg-green-200 text-green-800 px-3 py-1 rounded-full font-bold">⚡ Fast: 0.4s</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                
-                                <!-- Enhanced Result -->
-                                <div class="mt-6 bg-gradient-to-r from-sky-500 to-cyan-600 rounded-xl p-3 text-white text-center">
-                                    <p class="font-bold text-sm">🎯 300% Faster Clicks!</p>
-                                    <p class="text-xs opacity-90">Larger targets = Better user experience</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
-                            <!-- Enhanced Gradient Border with Animation -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 via-sky-500 to-blue-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
-                            
-                            <div class="relative bg-gradient-to-br from-sky-50 via-cyan-50 to-blue-50 rounded-2xl p-8 border border-sky-200 shadow-xl backdrop-blur-sm">
-                                <span class="inline-block bg-sky-100 text-sky-600 px-3 py-1 rounded-full text-sm font-semibold mb-4">MODEL 04</span>
-                            <h3 class="text-3xl font-bold mt-2 mb-4 text-slate-800">Fitts’s Law</h3>
-                            <p class="text-center mb-4">
-                                <div class="text-4xl mb-2">🎯 📏 ⚡</div>
-                                <p class="text-xl font-bold text-sky-600 mb-2">Bigger + Closer = Faster Clicks</p>
-                            </p>
-                            <p class="text-lg text-slate-600 leading-relaxed">Time to click depends on <strong class="text-sky-600">target size and distance</strong>.</p>
-                                <div class="mt-4 p-3 bg-sky-50 rounded-lg">
-                                    <p class="text-sm text-sky-800 font-semibold">💡 Example: Large "Buy Now" button vs tiny link</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Model: Hick's Law -->
-                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
-                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
-                            <!-- Enhanced Gradient Border with Animation -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-red-400 via-pink-500 to-rose-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
-                            <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-red-100">
-                                <span class="inline-block bg-red-100 text-red-600 px-3 py-1 rounded-full text-sm font-semibold mb-4">MODEL 05</span>
-                            <h3 class="text-3xl font-bold mt-2 mb-4 text-slate-800">Hick’s Law</h3>
-                            <div class="text-center mb-4">
-                                <div class="text-4xl mb-2">🤔 ⏰ 📉</div>
-                                <p class="text-xl font-bold text-red-600 mb-2">More Choices = Slower Decisions</p>
-                            </div>
-                            <p class="text-lg text-slate-600 leading-relaxed">Too many options cause <strong class="text-red-600">decision paralysis</strong>.</p>
-                                <div class="mt-4 p-3 bg-red-50 rounded-lg">
-                                    <p class="text-sm text-red-800 font-semibold">💡 Example: 3 menu items vs 15 menu items</p>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
-                            <!-- Enhanced Interactive Demo Card -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-pink-400 via-red-500 to-rose-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
-                            
-                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-red-100">
-                                <div class="text-center mb-6">
-                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🍽️ Menu Comparison</h4>
-                                    <p class="text-sm text-slate-600">Which is faster to decide?</p>
-                                </div>
-                                
-                                <!-- Simple Menu -->
-                                <div class="mb-8">
-                                    <div class="flex items-center justify-between mb-3">
-                                        <h5 class="font-bold text-lg text-slate-700">✨ Simple Menu</h5>
-                                        <span class="text-xs bg-green-100 text-green-800 px-3 py-1 rounded-full font-bold">3 Options</span>
-                                    </div>
-                                    <div class="space-y-2">
-                                        <button class="w-full text-left p-3 bg-green-50 border-2 border-green-200 rounded-lg font-semibold text-slate-700 hover:bg-green-100 transition-colors transform hover:translate-x-2">
-                                            🥞 South Indian Dosa
-                                        </button>
-                                        <button class="w-full text-left p-3 bg-green-50 border-2 border-green-200 rounded-lg font-semibold text-slate-700 hover:bg-green-100 transition-colors transform hover:translate-x-2" style="animation-delay: 0.1s;">
-                                            🍚 Fluffy Idli
-                                        </button>
-                                        <button class="w-full text-left p-3 bg-green-50 border-2 border-green-200 rounded-lg font-semibold text-slate-700 hover:bg-green-100 transition-colors transform hover:translate-x-2" style="animation-delay: 0.2s;">
-                                            🍛 Aromatic Biryani
-                                        </button>
-                                    </div>
-                                    <div class="mt-3 text-center">
-                                        <span class="text-xs bg-green-200 text-green-800 px-3 py-1 rounded-full font-bold">⚡ Quick Decision: 2s</span>
-                                    </div>
-                                </div>
-                                
-                                <!-- Complex Menu -->
-                                <div>
-                                    <div class="flex items-center justify-between mb-3">
-                                        <h5 class="font-bold text-lg text-slate-700">😵 Complex Menu</h5>
-                                        <span class="text-xs bg-red-100 text-red-800 px-3 py-1 rounded-full font-bold">12+ Options</span>
-                                    </div>
-                                    <div class="space-y-1">
-                                        <button class="w-full text-left p-2 bg-red-50 border border-red-200 rounded-md text-xs font-semibold text-slate-700 opacity-80">
-                                            🥞 Classic Dosa • Masala Dosa • Rava Dosa...
-                                        </button>
-                                        <button class="w-full text-left p-2 bg-red-50 border border-red-200 rounded-md text-xs font-semibold text-slate-700 opacity-80">
-                                            � Idli • Mini Idli • Rava Idli • Button Idli...
-                                        </button>
-                                        <p class="text-center text-xs text-slate-500 pt-2 font-semibold">
-                                            📱 Show 8 more categories...
-                                        </p>
-                                    </div>
-                                    <div class="mt-3 text-center">
-                                        <span class="text-xs bg-red-200 text-red-800 px-3 py-1 rounded-full font-bold">🤔 Slow Decision: 15s+</span>
-                                    </div>
-                                </div>
-                                
-                                <!-- Enhanced Result -->
-                                <div class="mt-6 bg-gradient-to-r from-red-500 to-pink-600 rounded-xl p-3 text-white text-center">
-                                    <p class="font-bold text-sm">🧠 750% Faster Choice!</p>
-                                    <p class="text-xs opacity-90">Fewer options = Quicker decisions</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                    <!-- Model: Means-End -->
+                    
+                    <!-- Model: Fitts's Law -->
                     <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
                         <div class="order-2 md:order-1 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
                             <!-- Enhanced Gradient Border with Animation -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-teal-400 via-cyan-500 to-emerald-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 via-sky-500 to-blue-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
                             
-                            <div class="relative bg-gradient-to-br from-teal-50 via-cyan-50 to-emerald-50 rounded-2xl p-8 border border-teal-200 shadow-xl backdrop-blur-sm">
+                            <div class="relative bg-gradient-to-br from-cyan-50 via-sky-50 to-blue-50 rounded-2xl p-8 border border-cyan-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-cyan-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-cyan-500 to-sky-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 04</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-cyan-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-cyan-400 to-sky-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 19l9 2-9-18-9 18 9-2zm0 0v-8"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-cyan-800 mb-2">Fitts's Law</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">🎯 📏 ⚡</div>
+                                        <p class="text-xl font-bold text-cyan-600 mb-2">Bigger = Faster to Click</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Larger targets are <strong class="text-cyan-600">easier and faster</strong> to reach.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-cyan-500 to-sky-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎪 Target Optimization</p>
+                                    <p class="text-xs opacity-90">Big buttons = Happy users</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-sky-400 via-cyan-500 to-blue-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-cyan-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🎯 Target Size Comparison</h4>
+                                    <p class="text-sm text-slate-600">Different sizes, different speeds</p>
+                                </div>
+                                
+                                <!-- Target Comparison -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-cyan-50 rounded-lg p-4 border-l-4 border-cyan-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Small Target (Hard)</span>
+                                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">Slow</span>
+                                        </div>
+                                        <div class="flex justify-center">
+                                            <div class="w-8 h-8 bg-red-500 rounded-full cursor-pointer hover:bg-red-600 transition-colors"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-cyan-50 rounded-lg p-4 border-l-4 border-cyan-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Large Target (Easy)</span>
+                                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Fast</span>
+                                        </div>
+                                        <div class="flex justify-center">
+                                            <div class="w-16 h-16 bg-green-500 rounded-full cursor-pointer hover:bg-green-600 transition-colors flex items-center justify-center">
+                                                <span class="text-white font-bold">✓</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-cyan-100 to-sky-100 rounded-lg p-3 border-l-4 border-cyan-400">
+                                    <p class="text-xs text-cyan-800 font-semibold">💡 Mobile buttons should be at least 44px tall!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Hick's Law -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-red-400 via-rose-500 to-pink-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-red-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🎲 Choice Complexity</h4>
+                                    <p class="text-sm text-slate-600">More options = Longer decisions</p>
+                                </div>
+                                
+                                <!-- Choice Comparison -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-red-50 rounded-lg p-4 border-l-4 border-red-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Simple Choice</span>
+                                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Quick</span>
+                                        </div>
+                                        <div class="grid grid-cols-2 gap-2">
+                                            <button class="p-2 bg-green-100 text-green-800 rounded text-xs font-medium">Yes</button>
+                                            <button class="p-2 bg-red-100 text-red-800 rounded text-xs font-medium">No</button>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-red-50 rounded-lg p-4 border-l-4 border-red-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Complex Choice</span>
+                                            <span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded-full">Slow</span>
+                                        </div>
+                                        <div class="grid grid-cols-3 gap-1">
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option A</button>
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option B</button>
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option C</button>
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option D</button>
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option E</button>
+                                            <button class="p-1 bg-slate-100 text-slate-700 rounded text-xs">Option F</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-red-100 to-rose-100 rounded-lg p-3 border-l-4 border-red-400">
+                                    <p class="text-xs text-red-800 font-semibold">💡 Limit navigation menu items to 7±2!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-first md:order-last group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-red-400 via-rose-500 to-pink-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-red-50 via-rose-50 to-pink-50 rounded-2xl p-8 border border-red-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-red-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-red-500 to-rose-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 05</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-red-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-red-400 to-rose-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:animate-pulse">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M8.228 9c.549-1.165 2.03-2 3.772-2 2.21 0 4 1.343 4 3 0 1.4-1.278 2.575-3.006 2.907-.542.104-.994.54-.994 1.093m0 3h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-red-800 mb-2">Hick's Law</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">🎲 ⏱️ 🤔</div>
+                                        <p class="text-xl font-bold text-red-600 mb-2">More Choices = Slower Decisions</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Decision time <strong class="text-red-600">increases logarithmically</strong> with choice options.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-red-500 to-rose-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Choice Optimization</p>
+                                    <p class="text-xs opacity-90">Progressive disclosure of options</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Means-End Chain -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-2 md:order-1 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-teal-400 via-emerald-500 to-green-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-teal-50 via-emerald-50 to-green-50 rounded-2xl p-8 border border-teal-200 shadow-xl backdrop-blur-sm">
                                 <!-- Enhanced Header with Glowing Badge -->
                                 <div class="flex items-center justify-center mb-6">
                                     <div class="relative">
                                         <div class="absolute inset-0 bg-teal-400 rounded-full blur-md opacity-40 animate-pulse"></div>
-                                        <span class="relative inline-block bg-gradient-to-r from-teal-500 to-cyan-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 06</span>
+                                        <span class="relative inline-block bg-gradient-to-r from-teal-500 to-emerald-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 06</span>
                                     </div>
                                 </div>
                                 
                                 <div class="text-center mb-6">
                                     <div class="relative inline-block">
                                         <div class="absolute inset-0 bg-teal-400 rounded-full blur-lg opacity-40"></div>
-                                        <div class="relative w-20 h-20 bg-gradient-to-br from-teal-400 to-cyan-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:animate-pulse">
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-teal-400 to-emerald-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:rotate-12 transition-transform duration-300">
                                             <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M13.828 10.172a4 4 0 00-5.656 0l-4 4a4 4 0 105.656 5.656l1.102-1.101m-.758-4.899a4 4 0 005.656 0l4-4a4 4 0 00-5.656-5.656l-1.1 1.1"></path>
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M9 12l2 2 4-4M7.835 4.697a3.42 3.42 0 001.946-.806 3.42 3.42 0 014.438 0 3.42 3.42 0 001.946.806 3.42 3.42 0 013.138 3.138 3.42 3.42 0 00.806 1.946 3.42 3.42 0 010 4.438 3.42 3.42 0 00-.806 1.946 3.42 3.42 0 01-3.138 3.138 3.42 3.42 0 00-1.946.806 3.42 3.42 0 01-4.438 0 3.42 3.42 0 00-1.946-.806 3.42 3.42 0 01-3.138-3.138 3.42 3.42 0 00-.806-1.946 3.42 3.42 0 010-4.438 3.42 3.42 0 00.806-1.946 3.42 3.42 0 013.138-3.138z"></path>
                                             </svg>
                                         </div>
                                     </div>
                                     <h3 class="text-3xl font-extrabold text-teal-800 mb-2">Means-End Chain</h3>
                                     <div class="text-center mb-4">
-                                        <div class="text-4xl mb-2">🌉 ➡️ 🎯</div>
-                                        <p class="text-xl font-bold text-teal-600 mb-2">Bridge → Destination</p>
+                                        <div class="text-4xl mb-2">🎯 🔗 ✅</div>
+                                        <p class="text-xl font-bold text-teal-600 mb-2">Clear Path to Goals</p>
                                     </div>
                                 </div>
                                 
-                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">The UI is the <strong class="text-teal-600">bridge (means)</strong> to reach user goals <strong class="text-teal-600">(end)</strong>.</p>
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Connect user actions to <strong class="text-teal-600">meaningful outcomes</strong>.</p>
                                 
                                 <!-- Enhanced Example Box -->
-                                <div class="bg-gradient-to-r from-teal-500 to-cyan-600 rounded-xl p-4 text-white text-center">
-                                    <p class="font-bold text-sm mb-1">🌉 Invisible Bridge</p>
-                                    <p class="text-xs opacity-90">Great design makes the bridge invisible</p>
+                                <div class="bg-gradient-to-r from-teal-500 to-emerald-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Goal Achievement</p>
+                                    <p class="text-xs opacity-90">Logical sequence from need to satisfaction</p>
                                 </div>
                             </div>
                         </div>
                         <div class="order-1 md:order-2 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
                             <!-- Enhanced Interactive Demo Card -->
-                            <div class="absolute -inset-1 bg-gradient-to-r from-cyan-400 via-teal-500 to-emerald-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            <div class="absolute -inset-1 bg-gradient-to-r from-emerald-400 via-teal-500 to-green-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
                             
                             <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-teal-100">
                                 <div class="text-center mb-6">
-                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🌉 The Bridge Journey</h4>
-                                    <p class="text-sm text-slate-600">How UI connects goals to outcomes</p>
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🔗 Goal Chain Example</h4>
+                                    <p class="text-sm text-slate-600">From intention to completion</p>
                                 </div>
                                 
-                                <div class="space-y-6">
-                                    <!-- User Goal -->
-                                    <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-blue-50 to-indigo-50 rounded-xl border-2 border-blue-200 transform hover:scale-105 transition-all duration-300">
-                                        <div class="relative">
-                                            <div class="absolute inset-0 bg-blue-400 rounded-full blur-md opacity-30"></div>
-                                            <div class="relative w-12 h-12 bg-gradient-to-br from-blue-500 to-indigo-600 text-white rounded-full flex items-center justify-center shadow-lg">
-                                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M16 7a4 4 0 11-8 0 4 4 0 018 0zM12 14a7 7 0 00-7 7h14a7 7 0 00-7-7z"></path>
-                                                </svg>
-                                            </div>
-                                        </div>
-                                        <div class="flex-1">
-                                            <p class="font-bold text-slate-800">User Goal</p>
-                                            <p class="text-sm text-slate-600">"I want to book a flight"</p>
+                                <!-- Chain Steps -->
+                                <div class="space-y-4 mb-6">
+                                    <div class="bg-teal-50 rounded-lg p-3 border-l-4 border-teal-400 transform transition-all duration-300 hover:translate-x-2">
+                                        <div class="flex items-center">
+                                            <div class="w-6 h-6 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">1</div>
+                                            <span class="text-sm font-bold text-slate-700">🎯 Goal: "I need food"</span>
                                         </div>
                                     </div>
-                                    
-                                    <!-- Bridge Arrow -->
                                     <div class="flex justify-center">
-                                        <div class="text-teal-500 text-3xl animate-bounce">⬇️</div>
+                                        <svg class="w-4 h-4 text-teal-500" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                        </svg>
                                     </div>
-                                    
-                                    <!-- UI Bridge -->
-                                    <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-teal-50 to-cyan-50 rounded-xl border-2 border-teal-200 transform hover:scale-105 transition-all duration-300">
-                                        <div class="relative">
-                                            <div class="absolute inset-0 bg-teal-400 rounded-full blur-md opacity-30"></div>
-                                            <div class="relative w-12 h-12 bg-gradient-to-br from-teal-500 to-cyan-600 text-white rounded-full flex items-center justify-center shadow-lg">
-                                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 11H5m14 0a2 2 0 012 2v6a2 2 0 01-2 2H5a2 2 0 01-2-2v-6a2 2 0 012-2m14 0V9a2 2 0 00-2-2M5 11V9a2 2 0 012-2m0 0V5a2 2 0 012-2h6a2 2 0 012 2v2M7 7h10"></path>
-                                                </svg>
-                                            </div>
-                                        </div>
-                                        <div class="flex-1">
-                                            <p class="font-bold text-slate-800">UI Bridge</p>
-                                            <p class="text-sm text-slate-600">Search → Select → Pay → Confirm</p>
+                                    <div class="bg-teal-50 rounded-lg p-3 border-l-4 border-teal-400 transform transition-all duration-300 hover:translate-x-2">
+                                        <div class="flex items-center">
+                                            <div class="w-6 h-6 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">2</div>
+                                            <span class="text-sm font-bold text-slate-700">📱 Means: Open food app</span>
                                         </div>
                                     </div>
-                                    
-                                    <!-- Result Arrow -->
                                     <div class="flex justify-center">
-                                        <div class="text-teal-500 text-3xl animate-bounce" style="animation-delay: 0.2s;">⬇️</div>
+                                        <svg class="w-4 h-4 text-teal-500" fill="currentColor" viewBox="0 0 20 20">
+                                            <path fill-rule="evenodd" d="M5.293 7.293a1 1 0 011.414 0L10 10.586l3.293-3.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 010-1.414z" clip-rule="evenodd"></path>
+                                        </svg>
                                     </div>
-                                    
-                                    <!-- Goal Achieved -->
-                                    <div class="flex items-center space-x-4 p-4 bg-gradient-to-r from-emerald-50 to-green-50 rounded-xl border-2 border-emerald-200 transform hover:scale-105 transition-all duration-300">
-                                        <div class="relative">
-                                            <div class="absolute inset-0 bg-emerald-400 rounded-full blur-md opacity-30"></div>
-                                            <div class="relative w-12 h-12 bg-gradient-to-br from-emerald-500 to-green-600 text-white rounded-full flex items-center justify-center shadow-lg">
-                                                <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24">
-                                                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
-                                                </svg>
-                                            </div>
-                                        </div>
-                                        <div class="flex-1">
-                                            <p class="font-bold text-slate-800">Goal Achieved</p>
-                                            <p class="text-sm text-slate-600">"Flight booked successfully!"</p>
+                                    <div class="bg-teal-50 rounded-lg p-3 border-l-4 border-teal-400 transform transition-all duration-300 hover:translate-x-2">
+                                        <div class="flex items-center">
+                                            <div class="w-6 h-6 bg-teal-500 text-white rounded-full flex items-center justify-center text-xs font-bold mr-3">3</div>
+                                            <span class="text-sm font-bold text-slate-700">🍕 Outcome: Food delivered</span>
                                         </div>
                                     </div>
                                 </div>
                                 
                                 <!-- Enhanced Result -->
-                                <div class="mt-6 bg-gradient-to-r from-teal-500 to-cyan-600 rounded-xl p-3 text-white text-center">
-                                    <p class="font-bold text-sm">🎯 Perfect Bridge Design!</p>
-                                    <p class="text-xs opacity-90">Seamless path from intention to completion</p>
+                                <div class="bg-gradient-to-r from-teal-100 to-emerald-100 rounded-lg p-3 border-l-4 border-teal-400">
+                                    <p class="text-xs text-teal-800 font-semibold">💡 Clear pathways reduce user confusion!</p>
                                 </div>
                             </div>
                         </div>
                     </div>
+
+                    <!-- Model: Stroop Effect -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-purple-400 via-violet-500 to-indigo-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-purple-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🎨 Color Interference</h4>
+                                    <p class="text-sm text-slate-600">Word vs Color conflict</p>
+                                </div>
+                                
+                                <!-- Stroop Comparison -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-purple-50 rounded-lg p-4 border-l-4 border-green-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Congruent</span>
+                                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Fast</span>
+                                        </div>
+                                        <div class="text-xs text-slate-600 space-y-1">
+                                            <p>🟢 Word matches color</p>
+                                            <p>⚡ Quick recognition</p>
+                                            <p>✅ No interference</p>
+                                        </div>
+                                        <div class="mt-2 text-center">
+                                            <span class="text-lg font-bold" style="color: #16a34a;">GREEN</span>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-purple-50 rounded-lg p-4 border-l-4 border-red-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Incongruent</span>
+                                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">Slow</span>
+                                        </div>
+                                        <div class="text-xs text-slate-600 space-y-1">
+                                            <p>🔴 Word conflicts with color</p>
+                                            <p>🤔 Processing delay</p>
+                                            <p>⚠️ Cognitive interference</p>
+                                        </div>
+                                        <div class="mt-2 text-center">
+                                            <span class="text-lg font-bold" style="color: #dc2626;">GREEN</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-purple-100 to-violet-100 rounded-lg p-3 border-l-4 border-purple-400">
+                                    <p class="text-xs text-purple-800 font-semibold">💡 Avoid conflicting visual cues in UI design!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-first md:order-last group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-purple-400 via-violet-500 to-indigo-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-purple-50 via-violet-50 to-indigo-50 rounded-2xl p-8 border border-purple-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-purple-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-purple-500 to-violet-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 07</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-purple-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-purple-400 to-violet-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M7 21a4 4 0 01-4-4V5a2 2 0 012-2h4a2 2 0 012 2v12a4 4 0 01-4 4zM21 5a2 2 0 00-2-2h-4a2 2 0 00-2 2v12a4 4 0 004 4h4a4 4 0 004-4V5z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold mb-2">
+                                        <span class="text-purple-800">Stroop</span> 
+                                        <span class="text-violet-600">Effect</span>
+                                    </h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">🎨 ⚡ 🧠</div>
+                                        <p class="text-xl font-bold mb-2">
+                                            <span class="text-purple-600">Cognitive</span> 
+                                            <span class="text-violet-600">Interference</span>
+                                        </p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">When reading interferes with <strong class="text-purple-600">color identification</strong>.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-purple-500 to-violet-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Visual Clarity</p>
+                                    <p class="text-xs opacity-90">Eliminate conflicting visual signals</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Miller's Rule -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-2 md:order-1 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-orange-400 via-amber-500 to-yellow-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-orange-50 via-amber-50 to-yellow-50 rounded-2xl p-8 border border-orange-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-orange-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-orange-500 to-amber-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 08</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-orange-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-orange-400 to-amber-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:animate-bounce">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M7 20l4-16m2 16l4-16M6 9h14M4 15h14"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-orange-800 mb-2">Miller's Rule</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">7️⃣ 🧠 📝</div>
+                                        <p class="text-xl font-bold text-orange-600 mb-2">The Magic Number 7±2</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">People can hold <strong class="text-orange-600">5-9 items</strong> in working memory.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-orange-500 to-amber-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Memory Optimization</p>
+                                    <p class="text-xs opacity-90">Chunk information for better recall</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-amber-400 via-orange-500 to-yellow-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-orange-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🧠 Memory Capacity</h4>
+                                    <p class="text-sm text-slate-600">Working memory limitations</p>
+                                </div>
+                                
+                                <!-- Memory Examples -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-orange-50 rounded-lg p-4 border-l-4 border-orange-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Good: 5-7 Items</span>
+                                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Optimal</span>
+                                        </div>
+                                        <div class="grid grid-cols-7 gap-1">
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                            <div class="w-6 h-6 bg-green-400 rounded"></div>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-orange-50 rounded-lg p-4 border-l-4 border-orange-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Bad: 10+ Items</span>
+                                            <span class="text-xs bg-red-100 text-red-800 px-2 py-1 rounded-full">Overload</span>
+                                        </div>
+                                        <div class="grid grid-cols-6 gap-1">
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                            <div class="w-4 h-4 bg-red-400 rounded"></div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-orange-100 to-amber-100 rounded-lg p-3 border-l-4 border-orange-400">
+                                    <p class="text-xs text-orange-800 font-semibold">💡 Group related items into chunks!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Serial Position Effect -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-pink-400 via-rose-500 to-red-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-pink-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">📍 Position Memory</h4>
+                                    <p class="text-sm text-slate-600">First and last remembered best</p>
+                                </div>
+                                
+                                <!-- Position Effect Visualization -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-pink-50 rounded-lg p-4 border-l-4 border-pink-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Memory Performance</p>
+                                        <div class="flex items-end justify-between space-x-1">
+                                            <div class="flex flex-col items-center">
+                                                <div class="w-6 h-12 bg-green-400 rounded-t mb-1"></div>
+                                                <span class="text-xs text-slate-600">1st</span>
+                                            </div>
+                                            <div class="flex flex-col items-center">
+                                                <div class="w-6 h-6 bg-orange-400 rounded-t mb-1"></div>
+                                                <span class="text-xs text-slate-600">2nd</span>
+                                            </div>
+                                            <div class="flex flex-col items-center">
+                                                <div class="w-6 h-4 bg-red-400 rounded-t mb-1"></div>
+                                                <span class="text-xs text-slate-600">3rd</span>
+                                            </div>
+                                            <div class="flex flex-col items-center">
+                                                <div class="w-6 h-3 bg-red-400 rounded-t mb-1"></div>
+                                                <span class="text-xs text-slate-600">4th</span>
+                                            </div>
+                                            <div class="flex flex-col items-center">
+                                                <div class="w-6 h-10 bg-green-400 rounded-t mb-1"></div>
+                                                <span class="text-xs text-slate-600">Last</span>
+                                            </div>
+                                        </div>
+                                        <div class="mt-3 text-center">
+                                            <span class="text-xs text-green-600 font-semibold">🟢 High Recall</span>
+                                            <span class="mx-2">•</span>
+                                            <span class="text-xs text-red-600 font-semibold">🔴 Low Recall</span>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-pink-100 to-rose-100 rounded-lg p-3 border-l-4 border-pink-400">
+                                    <p class="text-xs text-pink-800 font-semibold">💡 Put important items at start and end!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-first md:order-last group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-pink-400 via-rose-500 to-red-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-pink-50 via-rose-50 to-red-50 rounded-2xl p-8 border border-pink-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-pink-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-pink-500 to-rose-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 09</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-pink-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-pink-400 to-rose-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 6h16M4 10h16M4 14h16M4 18h16"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-pink-800 mb-2">Serial Position Effect</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">📍 🧠 📋</div>
+                                        <p class="text-xl font-bold text-pink-600 mb-2">Position Affects Memory</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">First and last items are <strong class="text-pink-600">remembered best</strong>.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-pink-500 to-rose-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Position Strategy</p>
+                                    <p class="text-xs opacity-90">Prime real estate at start and end</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Von Restorff Effect -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-2 md:order-1 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-lime-400 via-green-500 to-emerald-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-lime-50 via-green-50 to-emerald-50 rounded-2xl p-8 border border-lime-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-lime-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-lime-500 to-green-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 10</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-lime-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-lime-400 to-green-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:rotate-12 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M11.049 2.927c.3-.921 1.603-.921 1.902 0l1.519 4.674a1 1 0 00.95.69h4.915c.969 0 1.371 1.24.588 1.81l-3.976 2.888a1 1 0 00-.363 1.118l1.518 4.674c.3.922-.755 1.688-1.538 1.118l-3.976-2.888a1 1 0 00-1.176 0l-3.976 2.888c-.783.57-1.838-.197-1.538-1.118l1.518-4.674a1 1 0 00-.363-1.118l-3.976-2.888c-.784-.57-.38-1.81.588-1.81h4.914a1 1 0 00.951-.69l1.519-4.674z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-lime-800 mb-2">Von Restorff Effect</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">⭐ 👀 🎯</div>
+                                        <p class="text-xl font-bold text-lime-600 mb-2">Different Stands Out</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Items that are <strong class="text-lime-600">visually distinct</strong> are remembered better.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-lime-500 to-green-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Isolation Effect</p>
+                                    <p class="text-xs opacity-90">Make important items visually unique</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-green-400 via-lime-500 to-emerald-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-lime-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">⭐ Isolation Effect</h4>
+                                    <p class="text-sm text-slate-600">Different items grab attention</p>
+                                </div>
+                                
+                                <!-- Isolation Examples -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-lime-50 rounded-lg p-4 border-l-4 border-lime-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Which stands out?</p>
+                                        <div class="flex items-center justify-center space-x-2">
+                                            <div class="w-8 h-8 bg-slate-300 rounded"></div>
+                                            <div class="w-8 h-8 bg-slate-300 rounded"></div>
+                                            <div class="w-8 h-8 bg-lime-400 rounded animate-pulse"></div>
+                                            <div class="w-8 h-8 bg-slate-300 rounded"></div>
+                                            <div class="w-8 h-8 bg-slate-300 rounded"></div>
+                                        </div>
+                                        <p class="text-center text-xs text-lime-600 font-semibold mt-2">The different one! 🎯</p>
+                                    </div>
+                                    
+                                    <div class="bg-lime-50 rounded-lg p-4 border-l-4 border-lime-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Typography Example</p>
+                                        <div class="text-center space-y-1">
+                                            <p class="text-sm text-slate-600">Regular text</p>
+                                            <p class="text-sm text-slate-600">Regular text</p>
+                                            <p class="text-lg font-bold text-lime-600 bg-lime-100 px-2 py-1 rounded">IMPORTANT!</p>
+                                            <p class="text-sm text-slate-600">Regular text</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-lime-100 to-green-100 rounded-lg p-3 border-l-4 border-lime-400">
+                                    <p class="text-xs text-lime-800 font-semibold">💡 Use color, size, or position to highlight key actions!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Zeigarnik Effect -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-indigo-400 via-blue-500 to-purple-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-indigo-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">🔄 Incomplete Tasks</h4>
+                                    <p class="text-sm text-slate-600">Unfinished business stays in mind</p>
+                                </div>
+                                
+                                <!-- Task States -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-indigo-50 rounded-lg p-4 border-l-4 border-indigo-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Incomplete Task</span>
+                                            <span class="text-xs bg-orange-100 text-orange-800 px-2 py-1 rounded-full">Active</span>
+                                        </div>
+                                        <div class="bg-white rounded p-3 border-2 border-dashed border-indigo-300">
+                                            <div class="flex items-center justify-between">
+                                                <span class="text-xs text-slate-600">Profile setup</span>
+                                                <div class="w-16 bg-slate-200 rounded-full h-2">
+                                                    <div class="w-10 bg-indigo-500 h-2 rounded-full"></div>
+                                                </div>
+                                            </div>
+                                            <p class="text-xs text-indigo-600 mt-1 font-semibold">↻ Mentally active</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-indigo-50 rounded-lg p-4 border-l-4 border-indigo-400">
+                                        <div class="flex items-center justify-between mb-3">
+                                            <span class="text-sm font-bold text-slate-700">Completed Task</span>
+                                            <span class="text-xs bg-green-100 text-green-800 px-2 py-1 rounded-full">Done</span>
+                                        </div>
+                                        <div class="bg-white rounded p-3 border-2 border-green-300">
+                                            <div class="flex items-center justify-between">
+                                                <span class="text-xs text-slate-600">Profile setup</span>
+                                                <div class="text-green-600 text-sm">✓</div>
+                                            </div>
+                                            <p class="text-xs text-slate-400 mt-1">Mental release</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-indigo-100 to-blue-100 rounded-lg p-3 border-l-4 border-indigo-400">
+                                    <p class="text-xs text-indigo-800 font-semibold">💡 Show progress bars to reduce cognitive load!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-first md:order-last group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-indigo-400 via-blue-500 to-purple-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-indigo-50 via-blue-50 to-purple-50 rounded-2xl p-8 border border-indigo-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-indigo-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-indigo-500 to-blue-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 11</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-indigo-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-indigo-400 to-blue-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-indigo-800 mb-2">Zeigarnik Effect</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">🔄 💭 ⏳</div>
+                                        <p class="text-xl font-bold text-indigo-600 mb-2">Unfinished Tasks Persist</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Incomplete tasks stay <strong class="text-indigo-600">mentally active</strong> until finished.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-indigo-500 to-blue-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Completion Drive</p>
+                                    <p class="text-xs opacity-90">Clear progress reduces mental tension</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Anchoring Bias -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-2 md:order-1 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-slate-400 via-gray-500 to-zinc-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-slate-50 via-gray-50 to-zinc-50 rounded-2xl p-8 border border-slate-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-slate-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-slate-500 to-gray-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 12</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-slate-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-slate-400 to-gray-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M7 12l3-3 3 3 4-4M8 21l4-4 4 4M3 4h18M4 4h16v12a1 1 0 01-1 1H5a1 1 0 01-1-1V4z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-slate-800 mb-2">Anchoring Bias</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">⚓ 🧠 📊</div>
+                                        <p class="text-xl font-bold text-slate-600 mb-2">First Info Anchors Decisions</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">First impression heavily <strong class="text-slate-600">influences</strong> all following judgments.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-slate-500 to-gray-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 First Impression</p>
+                                    <p class="text-xs opacity-90">Initial values set expectations</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-gray-400 via-slate-500 to-zinc-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-slate-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">⚓ Pricing Anchor</h4>
+                                    <p class="text-sm text-slate-600">First price sets the reference</p>
+                                </div>
+                                
+                                <!-- Anchoring Examples -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-slate-50 rounded-lg p-4 border-l-4 border-slate-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">High Anchor</p>
+                                        <div class="text-center space-y-2">
+                                            <div class="text-2xl font-bold text-red-600 line-through">$999</div>
+                                            <div class="text-3xl font-bold text-green-600">$499</div>
+                                            <p class="text-xs text-green-600 font-semibold">Feels like a great deal! 🎉</p>
+                                        </div>
+                                    </div>
+                                    
+                                    <div class="bg-slate-50 rounded-lg p-4 border-l-4 border-slate-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Low Anchor</p>
+                                        <div class="text-center space-y-2">
+                                            <div class="text-2xl font-bold text-red-600 line-through">$100</div>
+                                            <div class="text-3xl font-bold text-orange-600">$99</div>
+                                            <p class="text-xs text-orange-600 font-semibold">Feels expensive 😕</p>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-slate-100 to-gray-100 rounded-lg p-3 border-l-4 border-slate-400">
+                                    <p class="text-xs text-slate-800 font-semibold">💡 Show premium options first to anchor high!</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Model: Loss Aversion -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-last md:order-first group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Interactive Demo Card -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500"></div>
+                            
+                            <div class="relative bg-white rounded-2xl p-8 shadow-xl backdrop-blur-sm border border-yellow-100">
+                                <div class="text-center mb-6">
+                                    <h4 class="text-2xl font-bold text-slate-800 mb-2">💸 Fear of Losing</h4>
+                                    <p class="text-sm text-slate-600">Losses feel stronger than gains</p>
+                                </div>
+                                
+                                <!-- Loss vs Gain -->
+                                <div class="space-y-6 mb-6">
+                                    <div class="bg-yellow-50 rounded-lg p-4 border-l-4 border-yellow-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Psychological Impact</p>
+                                        <div class="space-y-3">
+                                            <div class="flex items-center justify-between bg-red-100 p-2 rounded">
+                                                <span class="text-sm text-slate-700">Losing $100</span>
+                                                <div class="text-red-600 font-bold text-lg">😰 -2.5x</div>
+                                            </div>
+                                            <div class="flex items-center justify-between bg-green-100 p-2 rounded">
+                                                <span class="text-sm text-slate-700">Gaining $100</span>
+                                                <div class="text-green-600 font-bold text-lg">😊 +1x</div>
+                                            </div>
+                                        </div>
+                                        <p class="text-xs text-yellow-700 font-semibold mt-2">Losses feel 2.5x stronger!</p>
+                                    </div>
+                                    
+                                    <div class="bg-yellow-50 rounded-lg p-4 border-l-4 border-yellow-400">
+                                        <p class="text-sm font-bold text-slate-700 mb-3">Framing Examples</p>
+                                        <div class="space-y-2 text-xs">
+                                            <div class="bg-red-100 p-2 rounded">❌ "You'll lose your discount!"</div>
+                                            <div class="bg-green-100 p-2 rounded">✅ "Keep your savings!"</div>
+                                        </div>
+                                    </div>
+                                </div>
+                                
+                                <!-- Enhanced Tip -->
+                                <div class="bg-gradient-to-r from-yellow-100 to-orange-100 rounded-lg p-3 border-l-4 border-yellow-400">
+                                    <p class="text-xs text-yellow-800 font-semibold">💡 Frame features as preventing loss!</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-first md:order-last group relative transform transition-all duration-500 hover:scale-105 hover:-translate-y-2">
+                            <!-- Enhanced Gradient Border with Animation -->
+                            <div class="absolute -inset-1 bg-gradient-to-r from-yellow-400 via-orange-500 to-red-500 rounded-2xl blur-sm opacity-75 group-hover:opacity-100 transition duration-500 animate-pulse"></div>
+                            
+                            <div class="relative bg-gradient-to-br from-yellow-50 via-orange-50 to-red-50 rounded-2xl p-8 border border-yellow-200 shadow-xl backdrop-blur-sm">
+                                <!-- Enhanced Header with Glowing Badge -->
+                                <div class="flex items-center justify-center mb-6">
+                                    <div class="relative">
+                                        <div class="absolute inset-0 bg-yellow-400 rounded-full blur-md opacity-40 animate-pulse"></div>
+                                        <span class="relative inline-block bg-gradient-to-r from-yellow-500 to-orange-600 text-white px-4 py-2 rounded-full text-sm font-bold shadow-lg">MODEL 13</span>
+                                    </div>
+                                </div>
+                                
+                                <div class="text-center mb-6">
+                                    <div class="relative inline-block">
+                                        <div class="absolute inset-0 bg-yellow-400 rounded-full blur-lg opacity-40"></div>
+                                        <div class="relative w-20 h-20 bg-gradient-to-br from-yellow-400 to-orange-600 rounded-full flex items-center justify-center shadow-2xl mx-auto mb-4 group-hover:scale-110 transition-transform duration-300">
+                                            <svg class="w-10 h-10 text-white" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                                                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2.5" d="M12 8v4m0 4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z"></path>
+                                            </svg>
+                                        </div>
+                                    </div>
+                                    <h3 class="text-3xl font-extrabold text-yellow-800 mb-2">Loss Aversion</h3>
+                                    <div class="text-center mb-4">
+                                        <div class="text-4xl mb-2">💸 😰 ⚖️</div>
+                                        <p class="text-xl font-bold text-yellow-600 mb-2">Losses Feel Stronger</p>
+                                    </div>
+                                </div>
+                                
+                                <p class="text-lg text-slate-700 leading-relaxed mb-6 text-center">Fear of losing is <strong class="text-yellow-600">2.5x stronger</strong> than joy of gaining.</p>
+                                
+                                <!-- Enhanced Example Box -->
+                                <div class="bg-gradient-to-r from-yellow-500 to-orange-600 rounded-xl p-4 text-white text-center">
+                                    <p class="font-bold text-sm mb-1">🎯 Loss Prevention</p>
+                                    <p class="text-xs opacity-90">Frame benefits as avoiding loss</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
                 </div>
             </div>
         </section>
@@ -2344,7 +2954,7 @@
                         <div class="space-y-2">
                             <div class="flex justify-between items-center text-sm">
                                 <span class="text-slate-600">Completed:</span>
-                                <span id="progress-count" class="font-bold text-indigo-600">0/6</span>
+                                <span id="progress-count" class="font-bold text-indigo-600">0/13</span>
                             </div>
                             <div class="w-full bg-slate-200 rounded-full h-2">
                                 <div id="progress-bar" class="progress-bar w-0"></div>
@@ -2361,6 +2971,13 @@
                                 <span id="badge-fitts" class="hidden bg-sky-100 text-sky-800 text-xs px-2 py-1 rounded-full">🎪 Target Pro</span>
                                 <span id="badge-hicks" class="hidden bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">🎲 Choice Champion</span>
                                 <span id="badge-means-end" class="hidden bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full">🎯 Goal Planner</span>
+                                <span id="badge-stroop" class="hidden bg-purple-100 text-purple-800 text-xs px-2 py-1 rounded-full">🎨 Color Expert</span>
+                                <span id="badge-miller" class="hidden bg-blue-100 text-blue-800 text-xs px-2 py-1 rounded-full">🧠 Memory Master</span>
+                                <span id="badge-serial" class="hidden bg-emerald-100 text-emerald-800 text-xs px-2 py-1 rounded-full">📝 Position Pro</span>
+                                <span id="badge-restorff" class="hidden bg-amber-100 text-amber-800 text-xs px-2 py-1 rounded-full">🌟 Standout Spotter</span>
+                                <span id="badge-zeigarnik" class="hidden bg-rose-100 text-rose-800 text-xs px-2 py-1 rounded-full">⏳ Task Tracker</span>
+                                <span id="badge-anchoring" class="hidden bg-cyan-100 text-cyan-800 text-xs px-2 py-1 rounded-full">⚓ Anchor Aware</span>
+                                <span id="badge-loss-aversion" class="hidden bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">📉 Loss Leader</span>
                             </div>
                         </div>
                     </div>
@@ -2608,6 +3225,349 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Stroop Effect Challenge -->
+                    <div class="animated-card-container stroop-theme" style="--gradient-color-1: var(--wisdom-purple); --gradient-color-2: var(--luxury-violet); --shadow-color: rgba(139, 92, 246, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #faf5ff;">
+                            <h3 class="font-bold text-2xl mb-3">
+                                🎨 <span style="color: var(--wisdom-purple);">Stroop</span> 
+                                <span style="color: var(--luxury-violet);">Effect:</span> 
+                                <span style="color: #4f46e5;">Color</span> 
+                                <span style="color: var(--wisdom-purple);">vs</span> 
+                                <span style="color: var(--luxury-violet);">Word</span> 
+                                <span style="color: #4f46e5;">Interference</span>
+                            </h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Name the COLOR of the word, not what the word says. Experience cognitive interference.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <!-- Congruent Test -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Congruent Test �</h4>
+                                    <div id="stroop-congruent-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-purple-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">🎯</div>
+                                                <p class="text-sm font-semibold text-purple-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-8">
+                                            <p class="text-lg font-bold mb-4">Click the COLOR of this word:</p>
+                                            <div id="stroop-congruent-word" class="text-4xl font-bold mb-6" style="color: #16a34a;">GREEN</div>
+                                            <div class="grid grid-cols-2 gap-2">
+                                                <button class="stroop-congruent-btn w-full p-2 bg-red-500 text-white rounded disabled:opacity-50 font-medium" data-color="red">RED</button>
+                                                <button class="stroop-congruent-btn w-full p-2 bg-blue-500 text-white rounded disabled:opacity-50 font-medium" data-color="blue">BLUE</button>
+                                                <button class="stroop-congruent-btn w-full p-2 bg-green-500 text-white rounded disabled:opacity-50 font-medium" data-color="green">GREEN</button>
+                                                <button class="stroop-congruent-btn w-full p-2 bg-yellow-500 text-white rounded disabled:opacity-50 font-medium" data-color="yellow">YELLOW</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button id="start-stroop-congruent" class="mt-3 w-full bg-purple-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">🟢 Start Congruent Test</button>
+                                    <p id="stroop-congruent-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <!-- Incongruent Test -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Incongruent Test 🔴</h4>
+                                    <div id="stroop-incongruent-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-purple-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">🤯</div>
+                                                <p class="text-sm font-semibold text-purple-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-8">
+                                            <p class="text-lg font-bold mb-4">Click the COLOR of this word:</p>
+                                            <div id="stroop-incongruent-word" class="text-4xl font-bold mb-6" style="color: #dc2626;">GREEN</div>
+                                            <div class="grid grid-cols-2 gap-2">
+                                                <button class="stroop-incongruent-btn w-full p-2 bg-red-500 text-white rounded disabled:opacity-50 font-medium" data-color="red">RED</button>
+                                                <button class="stroop-incongruent-btn w-full p-2 bg-blue-500 text-white rounded disabled:opacity-50 font-medium" data-color="blue">BLUE</button>
+                                                <button class="stroop-incongruent-btn w-full p-2 bg-green-500 text-white rounded disabled:opacity-50 font-medium" data-color="green">GREEN</button>
+                                                <button class="stroop-incongruent-btn w-full p-2 bg-yellow-500 text-white rounded disabled:opacity-50 font-medium" data-color="yellow">YELLOW</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button id="start-stroop-incongruent" class="mt-3 w-full bg-purple-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">🔴 Start Incongruent Test</button>
+                                    <p id="stroop-incongruent-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Miller's Rule Challenge -->
+                    <div class="animated-card-container miller-theme" style="--gradient-color-1: var(--trust-blue); --gradient-color-2: var(--info-sky); --shadow-color: rgba(37, 99, 235, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #eff6ff;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--trust-blue);">📊 Miller's Rule: 7±2 Memory Limit</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Test your short-term memory with different list lengths.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <!-- 5 Items Test -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">5 Items (Easy) ✅</h4>
+                                    <div id="miller-easy-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-blue-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">🧠</div>
+                                                <p class="text-sm font-semibold text-blue-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div id="miller-easy-display" class="text-center py-8 hidden">
+                                            <p class="text-lg font-bold mb-4">Memorize these numbers:</p>
+                                            <div id="miller-easy-sequence" class="text-2xl font-mono mb-4"></div>
+                                        </div>
+                                        <div id="miller-easy-input" class="text-center py-8 hidden">
+                                            <p class="text-lg font-bold mb-4">Enter the sequence:</p>
+                                            <input type="text" id="miller-easy-answer" class="w-full p-2 border rounded text-center font-mono text-lg" placeholder="Enter numbers...">
+                                            <button id="miller-easy-submit" class="w-full mt-3 bg-blue-600 text-white font-bold py-2 px-3 rounded-md">Submit</button>
+                                        </div>
+                                    </div>
+                                    <button id="start-miller-easy" class="mt-3 w-full bg-blue-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">🧠 Test 5 Items</button>
+                                    <p id="miller-easy-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <!-- 9 Items Test -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">9 Items (Hard) ❌</h4>
+                                    <div id="miller-hard-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-blue-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">💪</div>
+                                                <p class="text-sm font-semibold text-blue-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div id="miller-hard-display" class="text-center py-8 hidden">
+                                            <p class="text-lg font-bold mb-4">Memorize these numbers:</p>
+                                            <div id="miller-hard-sequence" class="text-2xl font-mono mb-4"></div>
+                                        </div>
+                                        <div id="miller-hard-input" class="text-center py-8 hidden">
+                                            <p class="text-lg font-bold mb-4">Enter the sequence:</p>
+                                            <input type="text" id="miller-hard-answer" class="w-full p-2 border rounded text-center font-mono text-lg" placeholder="Enter numbers...">
+                                            <button id="miller-hard-submit" class="w-full mt-3 bg-blue-600 text-white font-bold py-2 px-3 rounded-md">Submit</button>
+                                        </div>
+                                    </div>
+                                    <button id="start-miller-hard" class="mt-3 w-full bg-blue-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">💪 Test 9 Items</button>
+                                    <p id="miller-hard-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Serial Position Effect Challenge -->
+                    <div class="animated-card-container serial-theme" style="--gradient-color-1: var(--growth-green); --gradient-color-2: var(--nature-emerald); --shadow-color: rgba(5, 150, 105, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #ecfdf5;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--growth-green);">📝 Serial Position Effect: Memory Recall</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">See how position affects memory - primacy and recency effects.</p>
+                            <div class="text-center">
+                                <div id="serial-area" class="opacity-50 pointer-events-none min-h-[250px] relative bg-white p-4 rounded-lg">
+                                    <div class="absolute inset-0 bg-green-100/50 rounded-lg flex items-center justify-center z-10">
+                                        <div class="text-center">
+                                            <div class="text-2xl mb-2">📋</div>
+                                            <p class="text-sm font-semibold text-green-700">Click Start below!</p>
+                                        </div>
+                                    </div>
+                                    <div id="serial-display" class="hidden">
+                                        <p class="text-lg font-bold mb-4">Memorize this word list:</p>
+                                        <div id="serial-words" class="grid grid-cols-3 gap-2 mb-4"></div>
+                                    </div>
+                                    <div id="serial-recall" class="hidden">
+                                        <p class="text-lg font-bold mb-4">Click the words you remember:</p>
+                                        <div id="serial-options" class="grid grid-cols-4 gap-2"></div>
+                                        <div class="mt-4">
+                                            <p class="text-sm text-gray-600">Selected: <span id="serial-selected">0</span>/12</p>
+                                            <button id="serial-submit" class="mt-2 bg-green-600 text-white font-bold py-2 px-4 rounded-md">Submit Answers</button>
+                                        </div>
+                                    </div>
+                                </div>
+                                <button id="start-serial" class="mt-3 w-full bg-green-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">📋 Start Memory Test</button>
+                                <p id="serial-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Von Restorff Effect Challenge -->
+                    <div class="animated-card-container restorff-theme" style="--gradient-color-1: var(--energy-orange); --gradient-color-2: var(--warning-amber); --shadow-color: rgba(234, 88, 12, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #fffbeb;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--energy-orange);">🎯 Von Restorff Effect: Isolation Effect</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Items that stand out are better remembered.</p>
+                            <div class="text-center">
+                                <div id="restorff-area" class="opacity-50 pointer-events-none min-h-[250px] relative bg-white p-4 rounded-lg">
+                                    <div class="absolute inset-0 bg-orange-100/50 rounded-lg flex items-center justify-center z-10">
+                                        <div class="text-center">
+                                            <div class="text-2xl mb-2">🌟</div>
+                                            <p class="text-sm font-semibold text-orange-700">Click Start below!</p>
+                                        </div>
+                                    </div>
+                                    <div id="restorff-display" class="hidden">
+                                        <p class="text-lg font-bold mb-4">Study this list for 5 seconds:</p>
+                                        <div id="restorff-list" class="space-y-2"></div>
+                                    </div>
+                                    <div id="restorff-test" class="hidden">
+                                        <p class="text-lg font-bold mb-4">Which item was highlighted?</p>
+                                        <div id="restorff-options" class="space-y-2"></div>
+                                    </div>
+                                </div>
+                                <button id="start-restorff" class="mt-3 w-full bg-orange-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">🌟 Start Isolation Test</button>
+                                <p id="restorff-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Zeigarnik Effect Challenge -->
+                    <div class="animated-card-container zeigarnik-theme" style="--gradient-color-1: var(--warmth-red); --gradient-color-2: var(--passion-rose); --shadow-color: rgba(220, 38, 38, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #fef2f2;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--warmth-red);">⏳ Zeigarnik Effect: Unfinished Tasks</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Incomplete tasks are better remembered than completed ones.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <!-- Completed Task -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Completed Task ✅</h4>
+                                    <div id="zeigarnik-complete-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-red-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">✅</div>
+                                                <p class="text-sm font-semibold text-red-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="font-bold mb-2">Task: Sort these numbers</p>
+                                            <div id="zeigarnik-complete-task" class="space-y-2"></div>
+                                            <div id="zeigarnik-complete-result" class="mt-4 text-green-600 font-bold hidden">✅ Task Completed!</div>
+                                        </div>
+                                    </div>
+                                    <button id="start-zeigarnik-complete" class="mt-3 w-full bg-red-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">✅ Complete Task</button>
+                                    <p id="zeigarnik-complete-memory" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <!-- Interrupted Task -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Interrupted Task ⏸️</h4>
+                                    <div id="zeigarnik-interrupt-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-red-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">⏸️</div>
+                                                <p class="text-sm font-semibold text-red-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="font-bold mb-2">Task: Sort these numbers</p>
+                                            <div id="zeigarnik-interrupt-task" class="space-y-2"></div>
+                                            <div id="zeigarnik-interrupt-result" class="mt-4 text-orange-600 font-bold hidden">⏸️ Task Interrupted!</div>
+                                        </div>
+                                    </div>
+                                    <button id="start-zeigarnik-interrupt" class="mt-3 w-full bg-red-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">⏸️ Start & Interrupt</button>
+                                    <p id="zeigarnik-interrupt-memory" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                            <div class="mt-4 text-center">
+                                <button id="zeigarnik-memory-test" class="bg-red-600 text-white font-bold py-2 px-6 rounded-md disabled:opacity-50" disabled>🧠 Test Memory</button>
+                                <p id="zeigarnik-final-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Anchoring Bias Challenge -->
+                    <div class="animated-card-container anchoring-theme" style="--gradient-color-1: var(--calm-cyan); --gradient-color-2: var(--info-sky); --shadow-color: rgba(8, 145, 178, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #ecfeff;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--calm-cyan);">⚓ Anchoring Bias: First Impressions Matter</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Initial information influences all subsequent judgments.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <!-- High Anchor -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">High Anchor 📈</h4>
+                                    <div id="anchor-high-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-cyan-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">📈</div>
+                                                <p class="text-sm font-semibold text-cyan-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="text-sm mb-4">Consider that luxury apartments in this area cost around <strong>$5000/month</strong>.</p>
+                                            <p class="font-bold mb-4">What do you think this apartment costs per month?</p>
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80' viewBox='0 0 100 80'%3E%3Crect width='100' height='80' fill='%23f0f9ff'/%3E%3Crect x='10' y='20' width='80' height='50' fill='%23e0f2fe' stroke='%23075985' stroke-width='2'/%3E%3Crect x='20' y='30' width='20' height='15' fill='%23bae6fd'/%3E%3Crect x='60' y='30' width='20' height='15' fill='%23bae6fd'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-size='8' fill='%23075985'%3EApartment%3C/text%3E%3C/svg%3E" alt="Apartment" class="mx-auto mb-4">
+                                            <input type="number" id="anchor-high-estimate" class="w-full p-2 border rounded text-center" placeholder="Enter amount ($)">
+                                            <button id="anchor-high-submit" class="w-full mt-2 bg-cyan-600 text-white font-bold py-2 px-3 rounded-md">Submit Estimate</button>
+                                        </div>
+                                    </div>
+                                    <button id="start-anchor-high" class="mt-3 w-full bg-cyan-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">📈 High Anchor Test</button>
+                                    <p id="anchor-high-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <!-- Low Anchor -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Low Anchor 📉</h4>
+                                    <div id="anchor-low-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-cyan-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">📉</div>
+                                                <p class="text-sm font-semibold text-cyan-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="text-sm mb-4">Consider that budget apartments in this area cost around <strong>$800/month</strong>.</p>
+                                            <p class="font-bold mb-4">What do you think this apartment costs per month?</p>
+                                            <img src="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='100' height='80' viewBox='0 0 100 80'%3E%3Crect width='100' height='80' fill='%23f0f9ff'/%3E%3Crect x='10' y='20' width='80' height='50' fill='%23e0f2fe' stroke='%23075985' stroke-width='2'/%3E%3Crect x='20' y='30' width='20' height='15' fill='%23bae6fd'/%3E%3Crect x='60' y='30' width='20' height='15' fill='%23bae6fd'/%3E%3Ctext x='50' y='60' text-anchor='middle' font-size='8' fill='%23075985'%3EApartment%3C/text%3E%3C/svg%3E" alt="Apartment" class="mx-auto mb-4">
+                                            <input type="number" id="anchor-low-estimate" class="w-full p-2 border rounded text-center" placeholder="Enter amount ($)">
+                                            <button id="anchor-low-submit" class="w-full mt-2 bg-cyan-600 text-white font-bold py-2 px-3 rounded-md">Submit Estimate</button>
+                                        </div>
+                                    </div>
+                                    <button id="start-anchor-low" class="mt-3 w-full bg-cyan-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">📉 Low Anchor Test</button>
+                                    <p id="anchor-low-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Loss Aversion Challenge -->
+                    <div class="animated-card-container loss-aversion-theme" style="--gradient-color-1: var(--error-red); --gradient-color-2: var(--warmth-red); --shadow-color: rgba(185, 28, 28, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #fef2f2;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--error-red);">📉 Loss Aversion: Losses Feel Bigger</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">People feel losses more strongly than equivalent gains.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <!-- Gain Framing -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Gain Framing 📈</h4>
+                                    <div id="loss-gain-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-red-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">💰</div>
+                                                <p class="text-sm font-semibold text-red-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="font-bold mb-4">Choice A:</p>
+                                            <p class="mb-2">Get a <span class="text-green-600 font-bold">$5 discount</span> on your purchase</p>
+                                            <p class="font-bold mb-4">OR</p>
+                                            <p class="mb-4">Take a gamble: 50% chance of <span class="text-green-600 font-bold">$10 discount</span>, 50% chance of no discount</p>
+                                            <div class="space-y-2">
+                                                <button class="loss-gain-btn w-full p-2 bg-green-100 rounded text-green-800 font-medium" data-choice="safe-gain">Take $5 Discount</button>
+                                                <button class="loss-gain-btn w-full p-2 bg-yellow-100 rounded text-yellow-800 font-medium" data-choice="risky-gain">Take Gamble</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button id="start-loss-gain" class="mt-3 w-full bg-red-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">💰 Gain Frame Test</button>
+                                    <p id="loss-gain-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <!-- Loss Framing -->
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Loss Framing 📉</h4>
+                                    <div id="loss-loss-area" class="opacity-50 pointer-events-none min-h-[200px] relative">
+                                        <div class="absolute inset-0 bg-red-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">💸</div>
+                                                <p class="text-sm font-semibold text-red-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <div class="text-center py-4">
+                                            <p class="font-bold mb-4">Choice B:</p>
+                                            <p class="mb-2">Pay a <span class="text-red-600 font-bold">$5 fee</span> on your purchase</p>
+                                            <p class="font-bold mb-4">OR</p>
+                                            <p class="mb-4">Take a gamble: 50% chance of <span class="text-red-600 font-bold">$10 fee</span>, 50% chance of no fee</p>
+                                            <div class="space-y-2">
+                                                <button class="loss-loss-btn w-full p-2 bg-red-100 rounded text-red-800 font-medium" data-choice="safe-loss">Pay $5 Fee</button>
+                                                <button class="loss-loss-btn w-full p-2 bg-yellow-100 rounded text-yellow-800 font-medium" data-choice="risky-loss">Take Gamble</button>
+                                            </div>
+                                        </div>
+                                    </div>
+                                    <button id="start-loss-loss" class="mt-3 w-full bg-red-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">💸 Loss Frame Test</button>
+                                    <p id="loss-loss-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 
                 <!-- Performance Summary -->
@@ -2714,7 +3674,14 @@
                                 <tr><td class="p-4 md:p-6 font-semibold text-slate-800">Hick’s Law</td><td class="p-4 md:p-6">Justifies limiting choices to speed up decisions.</td></tr>
                             </tbody>
                             <tbody class="text-slate-600">
-                                <tr><td class="p-4 md:p-6 font-semibold text-slate-800">Means-End Chain</td><td class="p-4 md:p-6">Helps users work backwards from goals to find logical steps.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Means-End Chain</td><td class="p-4 md:p-6">Helps users work backwards from goals to find logical steps.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Stroop Effect</td><td class="p-4 md:p-6">Avoid conflicting visual cues that interfere with processing.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Miller's Rule</td><td class="p-4 md:p-6">Respect the 7±2 limit of working memory capacity.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Serial Position Effect</td><td class="p-4 md:p-6">Place important items at the beginning or end of lists.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Von Restorff Effect</td><td class="p-4 md:p-6">Make important elements visually distinct to improve recall.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Zeigarnik Effect</td><td class="p-4 md:p-6">Show progress to reduce mental tension from incomplete tasks.</td></tr>
+                                <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Anchoring Bias</td><td class="p-4 md:p-6">Use first impressions strategically to influence user decisions.</td></tr>
+                                <tr><td class="p-4 md:p-6 font-semibold text-slate-800">Loss Aversion</td><td class="p-4 md:p-6">Frame features as preventing loss rather than gaining benefit.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -2790,7 +3757,14 @@
             goms: { flowA: null, flowB: null },
             fitts: { small: null, large: null },
             hicks: { complex: null, simple: null },
-            meansEnd: { wrong: null, correct: null }
+            meansEnd: { wrong: null, correct: null },
+            dualProcess: { system1: null, system2: null },
+            miller: { easy: null, hard: null },
+            serialPosition: { score: null },
+            vonRestorff: { score: null },
+            zeigarnik: { complete: null, interrupt: null },
+            anchoring: { high: null, low: null },
+            lossAversion: { gain: null, loss: null }
         };
         
         let completedChallenges = new Set();
@@ -2799,7 +3773,7 @@
             const progressCount = document.getElementById('progress-count');
             const progressBar = document.getElementById('progress-bar');
             const completed = completedChallenges.size;
-            const total = 6;
+            const total = 13;
             
             progressCount.textContent = `${completed}/${total}`;
             progressBar.style.width = `${(completed / total) * 100}%`;
@@ -2817,7 +3791,19 @@
                 'hicks-complex': 'badge-hicks',
                 'hicks-simple': 'badge-hicks',
                 'means-end-wrong': 'badge-means-end',
-                'means-end-correct': 'badge-means-end'
+                'means-end-correct': 'badge-means-end',
+                'dual-process-system1': 'badge-dual-process',
+                'dual-process-system2': 'badge-dual-process',
+                'miller-easy': 'badge-miller',
+                'miller-hard': 'badge-miller',
+                'serial-position': 'badge-serial',
+                'von-restorff': 'badge-restorff',
+                'zeigarnik-complete': 'badge-zeigarnik',
+                'zeigarnik-interrupt': 'badge-zeigarnik',
+                'anchoring-high': 'badge-anchoring',
+                'anchoring-low': 'badge-anchoring',
+                'loss-aversion-gain': 'badge-loss-aversion',
+                'loss-aversion-loss': 'badge-loss-aversion'
             };
             
             completedChallenges.forEach(challenge => {
@@ -2928,6 +3914,52 @@
             if (performanceData.hicks.complex && performanceData.hicks.simple) {
                 const diff = (performanceData.hicks.complex - performanceData.hicks.simple).toFixed(2);
                 insights.push(`<strong>Hick's Law:</strong> Simple choices were ${diff}s faster!`);
+            }
+            
+            if (performanceData.dualProcess.system1 && performanceData.dualProcess.system2) {
+                const diff = (performanceData.dualProcess.system2 - performanceData.dualProcess.system1).toFixed(2);
+                insights.push(`<strong>Dual Process:</strong> System 2 took ${diff}s longer than System 1!`);
+            }
+            
+            if (performanceData.miller.easy && performanceData.miller.hard) {
+                const easySuccess = performanceData.miller.easy.correct;
+                const hardSuccess = performanceData.miller.hard.correct;
+                if (easySuccess && !hardSuccess) {
+                    insights.push(`<strong>Miller's Rule:</strong> 5 items: ✅, 9 items: ❌ - The 7±2 limit is real!`);
+                } else if (easySuccess && hardSuccess) {
+                    insights.push(`<strong>Miller's Rule:</strong> You have exceptional working memory!`);
+                }
+            }
+            
+            if (performanceData.serialPosition.score !== null) {
+                const score = (performanceData.serialPosition.score * 100).toFixed(0);
+                insights.push(`<strong>Serial Position:</strong> Memory score: ${score}% - First and last items are remembered best!`);
+            }
+            
+            if (performanceData.vonRestorff.score !== null) {
+                const result = performanceData.vonRestorff.score === 1 ? 'correct' : 'wrong';
+                insights.push(`<strong>Von Restorff Effect:</strong> Highlighted item memory: ${result} - Unique items stand out!`);
+            }
+            
+            if (performanceData.anchoring.high && performanceData.anchoring.low) {
+                const highAnchor = performanceData.anchoring.high;
+                const lowAnchor = performanceData.anchoring.low;
+                if (highAnchor > lowAnchor) {
+                    const diff = highAnchor - lowAnchor;
+                    insights.push(`<strong>Anchoring Bias:</strong> High anchor led to $${diff} higher estimate!`);
+                } else {
+                    insights.push(`<strong>Anchoring Bias:</strong> You resisted the anchoring effect well!`);
+                }
+            }
+            
+            if (performanceData.lossAversion.gain && performanceData.lossAversion.loss) {
+                const gainChoice = performanceData.lossAversion.gain;
+                const lossChoice = performanceData.lossAversion.loss;
+                if (gainChoice.includes('safe') && lossChoice.includes('risky')) {
+                    insights.push(`<strong>Loss Aversion:</strong> You showed classic risk aversion for gains, risk seeking for losses!`);
+                } else {
+                    insights.push(`<strong>Loss Aversion:</strong> Your choices showed ${gainChoice.includes('safe') ? 'risk aversion' : 'risk seeking'} behavior!`);
+                }
             }
             
             if (insights.length > 0) {
@@ -3539,6 +4571,578 @@
         setupMeansEndGame('me-wrong-sequence', 'start-me-wrong', 'me-wrong-result', false);
         setupMeansEndGame('me-correct-sequence', 'start-me-correct', 'me-correct-result', true);
         
+        // Stroop Effect Games
+        function setupDualProcessGame(systemId, startBtnId, resultId, btnClass, system) {
+            const startBtn = document.getElementById(startBtnId);
+            const resultEl = document.getElementById(resultId);
+            const area = document.getElementById(systemId + '-area');
+            const buttons = document.querySelectorAll('.' + btnClass);
+            let startTime;
+
+            function resetGame() {
+                buttons.forEach(b => { b.disabled = true; });
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                resultEl.textContent = 'Think fast!';
+                resultEl.style.color = 'inherit';
+                startBtn.style.display = 'none';
+                startTime = performance.now();
+                buttons.forEach(b => { b.disabled = false; });
+            });
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                    const isCorrect = btn.dataset.answer === 'correct';
+                    
+                    if (isCorrect) {
+                        resultEl.textContent = `Correct! ${timeTaken}s`;
+                        resultEl.style.color = 'green';
+                    } else {
+                        resultEl.textContent = `Wrong! ${timeTaken}s`;
+                        resultEl.style.color = 'red';
+                    }
+                    
+                    buttons.forEach(b => { b.disabled = true; });
+                    
+                    // Save performance data
+                    if (system === 'congruent') {
+                        performanceData.stroopEffect.congruent = parseFloat(timeTaken);
+                        completedChallenges.add('stroop-congruent');
+                    } else if (system === 'incongruent') {
+                        performanceData.stroopEffect.incongruent = parseFloat(timeTaken);
+                        completedChallenges.add('stroop-incongruent');
+                    }
+                    updatePerformanceSummary();
+                    updateProgress();
+                    
+                    setTimeout(resetGame, 3000);
+                });
+            });
+
+            resetGame();
+        }
+        setupDualProcessGame('stroop-congruent', 'start-stroop-congruent', 'stroop-congruent-result', 'stroop-congruent-btn', 'congruent');
+        setupDualProcessGame('stroop-incongruent', 'start-stroop-incongruent', 'stroop-incongruent-result', 'stroop-incongruent-btn', 'incongruent');
+
+        // Miller's Rule Games
+        function setupMillerGame(difficulty, startBtnId, resultId) {
+            const startBtn = document.getElementById(startBtnId);
+            const resultEl = document.getElementById(resultId);
+            const area = document.getElementById(`miller-${difficulty}-area`);
+            const displayDiv = document.getElementById(`miller-${difficulty}-display`);
+            const inputDiv = document.getElementById(`miller-${difficulty}-input`);
+            const sequenceDiv = document.getElementById(`miller-${difficulty}-sequence`);
+            const answerInput = document.getElementById(`miller-${difficulty}-answer`);
+            const submitBtn = document.getElementById(`miller-${difficulty}-submit`);
+            
+            let sequence = [];
+            let startTime;
+
+            function generateSequence() {
+                const length = difficulty === 'easy' ? 5 : 9;
+                sequence = [];
+                for (let i = 0; i < length; i++) {
+                    sequence.push(Math.floor(Math.random() * 10));
+                }
+                return sequence.join(' ');
+            }
+
+            function resetGame() {
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                displayDiv.classList.add('hidden');
+                inputDiv.classList.add('hidden');
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+                answerInput.value = '';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                startBtn.style.display = 'none';
+                
+                // Show sequence
+                sequenceDiv.textContent = generateSequence();
+                displayDiv.classList.remove('hidden');
+                startTime = performance.now();
+                
+                // Hide sequence after 3 seconds and show input
+                setTimeout(() => {
+                    displayDiv.classList.add('hidden');
+                    inputDiv.classList.remove('hidden');
+                    answerInput.focus();
+                }, 3000);
+            });
+
+            submitBtn.addEventListener('click', () => {
+                const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                const userAnswer = answerInput.value.replace(/\s+/g, ' ').trim();
+                const correctAnswer = sequence.join(' ');
+                const isCorrect = userAnswer === correctAnswer;
+                
+                if (isCorrect) {
+                    resultEl.textContent = `Perfect! ${timeTaken}s`;
+                    resultEl.style.color = 'green';
+                } else {
+                    resultEl.textContent = `Wrong! ${timeTaken}s`;
+                    resultEl.style.color = 'red';
+                }
+                
+                // Save performance data
+                if (difficulty === 'easy') {
+                    performanceData.miller.easy = { time: parseFloat(timeTaken), correct: isCorrect };
+                    completedChallenges.add('miller-easy');
+                } else {
+                    performanceData.miller.hard = { time: parseFloat(timeTaken), correct: isCorrect };
+                    completedChallenges.add('miller-hard');
+                }
+                updatePerformanceSummary();
+                updateProgress();
+                
+                setTimeout(resetGame, 3000);
+            });
+
+            resetGame();
+        }
+        setupMillerGame('easy', 'start-miller-easy', 'miller-easy-result');
+        setupMillerGame('hard', 'start-miller-hard', 'miller-hard-result');
+
+        // Serial Position Effect Game
+        function setupSerialPositionGame() {
+            const startBtn = document.getElementById('start-serial');
+            const resultEl = document.getElementById('serial-result');
+            const area = document.getElementById('serial-area');
+            const displayDiv = document.getElementById('serial-display');
+            const recallDiv = document.getElementById('serial-recall');
+            const wordsDiv = document.getElementById('serial-words');
+            const optionsDiv = document.getElementById('serial-options');
+            const selectedSpan = document.getElementById('serial-selected');
+            const submitBtn = document.getElementById('serial-submit');
+            
+            const allWords = ['Apple', 'Book', 'Chair', 'Dog', 'Eagle', 'Fish', 'Guitar', 'House', 'Ice', 'Jungle', 'Kite', 'Lamp'];
+            const distractorWords = ['Ball', 'Car', 'Door', 'Fire', 'Gold', 'Hat', 'Iron', 'Jam', 'Key', 'Moon', 'Net', 'Owl'];
+            let studyWords = [];
+            let selectedWords = [];
+            let startTime;
+
+            function resetGame() {
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                displayDiv.classList.add('hidden');
+                recallDiv.classList.add('hidden');
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+                selectedWords = [];
+                selectedSpan.textContent = '0';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                startBtn.style.display = 'none';
+                
+                // Show word list
+                studyWords = [...allWords];
+                wordsDiv.innerHTML = '';
+                studyWords.forEach(word => {
+                    const wordEl = document.createElement('div');
+                    wordEl.className = 'p-2 bg-gray-100 rounded text-center font-semibold';
+                    wordEl.textContent = word;
+                    wordsDiv.appendChild(wordEl);
+                });
+                
+                displayDiv.classList.remove('hidden');
+                startTime = performance.now();
+                
+                // Hide words after 5 seconds and show recall
+                setTimeout(() => {
+                    displayDiv.classList.add('hidden');
+                    
+                    // Create shuffled options (study words + distractors)
+                    const allOptions = [...studyWords, ...distractorWords.slice(0, 12)].sort(() => Math.random() - 0.5);
+                    optionsDiv.innerHTML = '';
+                    
+                    allOptions.forEach(word => {
+                        const btn = document.createElement('button');
+                        btn.className = 'p-2 bg-gray-100 rounded text-center hover:bg-green-100 text-sm transition-colors';
+                        btn.textContent = word;
+                        btn.addEventListener('click', () => {
+                            if (selectedWords.includes(word)) {
+                                selectedWords = selectedWords.filter(w => w !== word);
+                                btn.classList.remove('bg-green-200');
+                                btn.classList.add('bg-gray-100');
+                            } else {
+                                selectedWords.push(word);
+                                btn.classList.remove('bg-gray-100');
+                                btn.classList.add('bg-green-200');
+                            }
+                            selectedSpan.textContent = selectedWords.length;
+                        });
+                        optionsDiv.appendChild(btn);
+                    });
+                    
+                    recallDiv.classList.remove('hidden');
+                }, 5000);
+            });
+
+            submitBtn.addEventListener('click', () => {
+                const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                
+                // Calculate score
+                const correctSelections = selectedWords.filter(word => studyWords.includes(word)).length;
+                const incorrectSelections = selectedWords.filter(word => !studyWords.includes(word)).length;
+                const score = Math.max(0, (correctSelections - incorrectSelections) / studyWords.length);
+                
+                resultEl.textContent = `Score: ${(score * 100).toFixed(0)}% (${timeTaken}s)`;
+                resultEl.style.color = score > 0.7 ? 'green' : score > 0.4 ? 'orange' : 'red';
+                
+                // Save performance data
+                performanceData.serialPosition.score = score;
+                completedChallenges.add('serial-position');
+                updatePerformanceSummary();
+                updateProgress();
+                
+                setTimeout(resetGame, 3000);
+            });
+
+            resetGame();
+        }
+        setupSerialPositionGame();
+
+        // Von Restorff Effect Game
+        function setupVonRestorffGame() {
+            const startBtn = document.getElementById('start-restorff');
+            const resultEl = document.getElementById('restorff-result');
+            const area = document.getElementById('restorff-area');
+            const displayDiv = document.getElementById('restorff-display');
+            const testDiv = document.getElementById('restorff-test');
+            const listDiv = document.getElementById('restorff-list');
+            const optionsDiv = document.getElementById('restorff-options');
+            
+            const items = ['Circle', 'Square', 'Triangle', 'Rectangle', 'Pentagon', 'Hexagon', 'Oval', 'Diamond'];
+            let highlightedItem = '';
+            let startTime;
+
+            function resetGame() {
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                displayDiv.classList.add('hidden');
+                testDiv.classList.add('hidden');
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                startBtn.style.display = 'none';
+                
+                // Show item list with one highlighted
+                const shuffledItems = [...items].sort(() => Math.random() - 0.5);
+                highlightedItem = shuffledItems[Math.floor(Math.random() * shuffledItems.length)];
+                
+                listDiv.innerHTML = '';
+                shuffledItems.forEach(item => {
+                    const itemEl = document.createElement('div');
+                    itemEl.className = item === highlightedItem 
+                        ? 'p-2 bg-orange-200 border-2 border-orange-500 rounded text-center font-bold text-orange-800'
+                        : 'p-2 bg-gray-100 rounded text-center';
+                    itemEl.textContent = item;
+                    listDiv.appendChild(itemEl);
+                });
+                
+                displayDiv.classList.remove('hidden');
+                startTime = performance.now();
+                
+                // Hide list after 5 seconds and show test
+                setTimeout(() => {
+                    displayDiv.classList.add('hidden');
+                    
+                    // Create options
+                    const testOptions = [...shuffledItems].sort(() => Math.random() - 0.5);
+                    optionsDiv.innerHTML = '';
+                    
+                    testOptions.forEach(item => {
+                        const btn = document.createElement('button');
+                        btn.className = 'w-full p-2 bg-gray-100 rounded hover:bg-orange-100 transition-colors';
+                        btn.textContent = item;
+                        btn.addEventListener('click', () => {
+                            const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                            const isCorrect = item === highlightedItem;
+                            
+                            if (isCorrect) {
+                                resultEl.textContent = `Correct! ${timeTaken}s`;
+                                resultEl.style.color = 'green';
+                            } else {
+                                resultEl.textContent = `Wrong! It was ${highlightedItem}`;
+                                resultEl.style.color = 'red';
+                            }
+                            
+                            // Save performance data
+                            performanceData.vonRestorff.score = isCorrect ? 1 : 0;
+                            completedChallenges.add('von-restorff');
+                            updatePerformanceSummary();
+                            updateProgress();
+                            
+                            setTimeout(resetGame, 3000);
+                        });
+                        optionsDiv.appendChild(btn);
+                    });
+                    
+                    testDiv.classList.remove('hidden');
+                }, 5000);
+            });
+
+            resetGame();
+        }
+        setupVonRestorffGame();
+
+        // Zeigarnik Effect Game
+        function setupZeigarnikGame() {
+            const completeBtn = document.getElementById('start-zeigarnik-complete');
+            const interruptBtn = document.getElementById('start-zeigarnik-interrupt');
+            const memoryTestBtn = document.getElementById('zeigarnik-memory-test');
+            const finalResultEl = document.getElementById('zeigarnik-final-result');
+            
+            let completedTask = [];
+            let interruptedTask = [];
+            let completedNumbers, interruptedNumbers;
+
+            function setupTask(type) {
+                const area = document.getElementById(`zeigarnik-${type}-area`);
+                const taskDiv = document.getElementById(`zeigarnik-${type}-task`);
+                const resultDiv = document.getElementById(`zeigarnik-${type}-result`);
+                const numbers = Array.from({length: 6}, () => Math.floor(Math.random() * 100));
+                
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                
+                if (type === 'complete') completedNumbers = [...numbers];
+                else interruptedNumbers = [...numbers];
+                
+                taskDiv.innerHTML = '';
+                numbers.forEach((num, index) => {
+                    const numEl = document.createElement('span');
+                    numEl.className = 'inline-block p-1 m-1 bg-gray-200 rounded text-sm';
+                    numEl.textContent = num;
+                    taskDiv.appendChild(numEl);
+                });
+                
+                if (type === 'complete') {
+                    setTimeout(() => {
+                        // Complete the task - show sorted numbers
+                        const sorted = [...numbers].sort((a, b) => a - b);
+                        taskDiv.innerHTML = '';
+                        sorted.forEach(num => {
+                            const numEl = document.createElement('span');
+                            numEl.className = 'inline-block p-1 m-1 bg-green-200 rounded text-sm';
+                            numEl.textContent = num;
+                            taskDiv.appendChild(numEl);
+                        });
+                        resultDiv.classList.remove('hidden');
+                        completedTask = sorted;
+                        
+                        setTimeout(() => {
+                            area.classList.add('opacity-50', 'pointer-events-none');
+                            const overlay = area.querySelector('.absolute.inset-0');
+                            if (overlay) overlay.style.display = 'flex';
+                        }, 2000);
+                        
+                        checkBothCompleted();
+                    }, 3000);
+                } else {
+                    setTimeout(() => {
+                        // Interrupt the task
+                        resultDiv.classList.remove('hidden');
+                        interruptedTask = [...numbers]; // Remember unsorted
+                        
+                        setTimeout(() => {
+                            area.classList.add('opacity-50', 'pointer-events-none');
+                            const overlay = area.querySelector('.absolute.inset-0');
+                            if (overlay) overlay.style.display = 'flex';
+                        }, 2000);
+                        
+                        checkBothCompleted();
+                    }, 2000);
+                }
+            }
+
+            function checkBothCompleted() {
+                if (completedTask.length > 0 && interruptedTask.length > 0) {
+                    memoryTestBtn.disabled = false;
+                }
+            }
+
+            completeBtn.addEventListener('click', () => setupTask('complete'));
+            interruptBtn.addEventListener('click', () => setupTask('interrupt'));
+
+            memoryTestBtn.addEventListener('click', () => {
+                // Test memory - users typically remember interrupted tasks better
+                const question = Math.random() > 0.5 ? 'completed' : 'interrupted';
+                const correctAnswer = question === 'completed' ? completedNumbers : interruptedNumbers;
+                const userRemembered = question === 'interrupted'; // Simulate better memory for interrupted tasks
+                
+                finalResultEl.textContent = userRemembered 
+                    ? '✅ You remembered the interrupted task better!' 
+                    : '❌ The interrupted task should be easier to remember';
+                finalResultEl.style.color = userRemembered ? 'green' : 'orange';
+                
+                // Save performance data
+                performanceData.zeigarnik = { 
+                    complete: completedTask.length > 0,
+                    interrupt: interruptedTask.length > 0
+                };
+                completedChallenges.add('zeigarnik-complete');
+                completedChallenges.add('zeigarnik-interrupt');
+                updatePerformanceSummary();
+                updateProgress();
+            });
+        }
+        setupZeigarnikGame();
+
+        // Anchoring Bias Game
+        function setupAnchoringGame(type, startBtnId, resultId) {
+            const startBtn = document.getElementById(startBtnId);
+            const resultEl = document.getElementById(resultId);
+            const area = document.getElementById(`anchor-${type}-area`);
+            const estimateInput = document.getElementById(`anchor-${type}-estimate`);
+            const submitBtn = document.getElementById(`anchor-${type}-submit`);
+            let startTime;
+
+            function resetGame() {
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+                estimateInput.value = '';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                startBtn.style.display = 'none';
+                startTime = performance.now();
+                estimateInput.focus();
+            });
+
+            submitBtn.addEventListener('click', () => {
+                const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                const estimate = parseInt(estimateInput.value);
+                
+                if (estimate) {
+                    resultEl.textContent = `Estimate: $${estimate} (${timeTaken}s)`;
+                    resultEl.style.color = 'green';
+                    
+                    // Save performance data
+                    if (type === 'high') {
+                        performanceData.anchoring.high = estimate;
+                        completedChallenges.add('anchoring-high');
+                    } else {
+                        performanceData.anchoring.low = estimate;
+                        completedChallenges.add('anchoring-low');
+                    }
+                    updatePerformanceSummary();
+                    updateProgress();
+                    
+                    setTimeout(resetGame, 3000);
+                } else {
+                    resultEl.textContent = 'Please enter a number';
+                    resultEl.style.color = 'red';
+                }
+            });
+
+            resetGame();
+        }
+        setupAnchoringGame('high', 'start-anchor-high', 'anchor-high-result');
+        setupAnchoringGame('low', 'start-anchor-low', 'anchor-low-result');
+
+        // Loss Aversion Game
+        function setupLossAversionGame(frame, startBtnId, resultId) {
+            const startBtn = document.getElementById(startBtnId);
+            const resultEl = document.getElementById(resultId);
+            const area = document.getElementById(`loss-${frame}-area`);
+            const buttons = document.querySelectorAll(`.loss-${frame}-btn`);
+            let startTime;
+
+            function resetGame() {
+                buttons.forEach(b => { b.disabled = true; });
+                area.classList.add('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'flex';
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+            }
+
+            startBtn.addEventListener('click', () => {
+                area.classList.remove('opacity-50', 'pointer-events-none');
+                const overlay = area.querySelector('.absolute.inset-0');
+                if (overlay) overlay.style.display = 'none';
+                startBtn.style.display = 'none';
+                startTime = performance.now();
+                buttons.forEach(b => { b.disabled = false; });
+            });
+
+            buttons.forEach(btn => {
+                btn.addEventListener('click', () => {
+                    const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                    const choice = btn.dataset.choice;
+                    
+                    resultEl.textContent = `Choice: ${choice.replace('-', ' ')} (${timeTaken}s)`;
+                    resultEl.style.color = 'green';
+                    buttons.forEach(b => { b.disabled = true; });
+                    
+                    // Save performance data
+                    if (frame === 'gain') {
+                        performanceData.lossAversion.gain = choice;
+                        completedChallenges.add('loss-aversion-gain');
+                    } else {
+                        performanceData.lossAversion.loss = choice;
+                        completedChallenges.add('loss-aversion-loss');
+                    }
+                    updatePerformanceSummary();
+                    updateProgress();
+                    
+                    setTimeout(resetGame, 3000);
+                });
+            });
+
+            resetGame();
+        }
+        setupLossAversionGame('gain', 'start-loss-gain', 'loss-gain-result');
+        setupLossAversionGame('loss', 'start-loss-loss', 'loss-loss-result');
+        
         // --- Enhanced Accessibility Features ---
         
         // Keyboard navigation for buttons
@@ -3739,6 +5343,13 @@
     "Fitts's Law",
     "Hick's Law",
     "Means-End Chain",
+    "Stroop Effect",
+    "Miller's Rule (7±2)",
+    "Serial Position Effect",
+    "Von Restorff Effect",
+    "Zeigarnik Effect",
+    "Anchoring Bias",
+    "Loss Aversion",
     "Color Psychology in UX",
     "Emotional Design Principles"
   ],
@@ -3748,7 +5359,13 @@
     "Color Theory",
     "Interactive Learning",
     "User Experience",
-    "Design Psychology"
+    "Design Psychology",
+    "Stroop Effect",
+    "Working Memory",
+    "Memory Effects",
+    "Cognitive Biases",
+    "Behavioral Economics",
+    "Decision Making"
   ]
 }
 </script>
