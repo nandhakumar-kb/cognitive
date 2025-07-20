@@ -17,7 +17,7 @@ This project demonstrates how cognitive models can be applied to create better u
 - **Responsive Animations**: Smooth, performance-optimized animations across all devices
 
 ### Educational Content
-- **5 Key Cognitive Models**: Mental Models, Cognitive Load Theory, GOMS Model, Fitts's Law, and Hick's Law
+- **6 Key Cognitive Models**: Mental Models, Cognitive Load Theory, GOMS Model, Fitts's Law, Hick's Law, and Means-End Chain
 - **Interactive Examples**: Visual demonstrations of each principle with animated cards
 - **Real-world Applications**: Practical examples from UX design with Indian context
 - **Professional Certificate**: Beautiful white certificate with completion date and verification
@@ -28,11 +28,12 @@ This project demonstrates how cognitive models can be applied to create better u
 - **GOMS Efficiency Test**: Compare different task flows for speed
 - **Fitts's Law Target Practice**: Hit small vs large targets to understand the law
 - **Hick's Law Choice Test**: Find items in simple vs complex lists
+- **Means-End Goal Planning**: Experience logical vs illogical task sequences
 - **Progress Tracking**: Real-time progress bar and achievement badges
 - **Performance Analytics**: Personalized completion time insights
 
 ### Completion System
-- **Progress Tracker**: Visual progress bar showing 0/5 to 5/5 completion
+- **Progress Tracker**: Visual progress bar showing 0/6 to 6/6 completion
 - **Achievement Badges**: Unlock special badges for each completed challenge
 - **Professional Certificate**: Elegant white certificate with decorative elements
 - **Auto-Generated Date**: Certificate automatically shows completion date
@@ -102,9 +103,12 @@ Click small vs large targets to understand how size affects interaction speed an
 ### 5. Hick's Law: Find Biryani
 Search for "Biryani" in a complex list (12 foods) vs a simple list (3 foods) to experience choice overload.
 
+### 6. Means-End Goal Planning
+Compare logical vs illogical task sequences when ordering food to understand goal-oriented user behavior.
+
 ### 🏆 Completion & Certification System
-- **Real-time Progress**: Track completion across all 5 challenges
-- **Achievement Badges**: Earn themed badges (Mind Reader, Load Master, Efficiency Expert, Target Pro, Choice Champion)
+- **Real-time Progress**: Track completion across all 6 challenges
+- **Achievement Badges**: Earn themed badges (Mind Reader, Load Master, Efficiency Expert, Target Pro, Choice Champion, Goal Planner)
 - **Professional Certificate**: Beautiful white certificate with:
   - Elegant decorative corner elements
   - Gradient accent colors
@@ -217,7 +221,7 @@ cognitive-models-ux/
 - ✅ **Colorful Dynamic Elements**: Rainbow gradients, moving lines, floating shapes, and energy orbs
 - ✅ **Performance Optimized**: 60fps animations with efficient GPU acceleration
 - ✅ **Fully Responsive Design**: Perfect experience across all devices and screen sizes
-- ✅ **Interactive Educational Platform**: 5 complete cognitive model demonstrations
+- ✅ **Interactive Educational Platform**: 6 complete cognitive model demonstrations
 - ✅ **Enhanced Typography**: Cosmic gradient text with glow effects
 - ✅ **Localized Content**: Indian context with Rupee currency and food examples
 - ✅ **Accessibility Focus**: High contrast cosmic colors for readability
@@ -240,7 +244,7 @@ cognitive-models-ux/
 ### Gamification & Completion
 - **Professional Certification**: Beautiful white certificate with elegant design
 - **Achievement System**: Unlock themed badges for each cognitive model mastered
-- **Progress Visualization**: Real-time progress bar from 0/5 to 5/5 completion
+- **Progress Visualization**: Real-time progress bar from 0/6 to 6/6 completion
 - **Performance Analytics**: Track completion times across all challenges
 - **Portfolio Ready**: Downloadable certificate for LinkedIn and professional portfolios
 
@@ -291,7 +295,7 @@ Created with ❤️ for the UX design community.
 *This project demonstrates that learning can be both educational and visually stunning. Dive into the universe of cognitive models with animations that capture your mind while teaching valuable UX principles. Complete all challenges to earn your professional certificate!*
 
 ### 🏆 What You'll Achieve
-- 🧠 **Master 5 Cognitive Models** - Deep understanding through hands-on practice
+- 🧠 **Master 6 Cognitive Models** - Deep understanding through hands-on practice
 - 🎮 **Complete Interactive Challenges** - Real experience with each principle
 - 🏅 **Earn Achievement Badges** - Unlock themed badges for each cognitive model
 - 📜 **Receive Professional Certificate** - Beautiful downloadable certificate with verification
