@@ -9,13 +9,52 @@
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
     <style>
-        /* --- Base & Theming --- */
+        /* --- Color Psychology & Theory Implementation --- */
+        :root {
+            /* Primary Psychology Colors */
+            --trust-blue: #2563eb;        /* Trust, reliability, focus */
+            --growth-green: #059669;      /* Growth, learning, success */
+            --energy-orange: #ea580c;     /* Energy, enthusiasm, creativity */
+            --wisdom-purple: #7c3aed;     /* Wisdom, imagination, innovation */
+            --warmth-red: #dc2626;        /* Attention, urgency, engagement */
+            --calm-cyan: #0891b2;         /* Calm, clarity, communication */
+            --balance-teal: #0d9488;      /* Balance, harmony, healing */
+            
+            /* Emotional Response Colors */
+            --joy-yellow: #f59e0b;        /* Joy, optimism, mental stimulation */
+            --confidence-indigo: #4f46e5; /* Confidence, depth, intelligence */
+            --nature-emerald: #10b981;    /* Nature, freshness, harmony */
+            --luxury-violet: #8b5cf6;     /* Luxury, sophistication, mystery */
+            --passion-rose: #e11d48;      /* Passion, love, excitement */
+            
+            /* Cognitive Load Reduction Colors */
+            --focus-slate: #475569;       /* Professional, neutral, focus */
+            --calm-gray: #6b7280;         /* Calm, sophisticated, timeless */
+            --light-neutral: #f8fafc;     /* Clean, spacious, clarity */
+            --contrast-dark: #1e293b;     /* High contrast, readability */
+            
+            /* Success & Error States */
+            --success-emerald: #065f46;   /* Deep success, achievement */
+            --warning-amber: #d97706;     /* Warning, caution, attention */
+            --error-red: #b91c1c;         /* Error, danger, stop */
+            --info-sky: #0284c7;          /* Information, helpful, guide */
+            
+            /* Accessibility & Contrast */
+            --high-contrast: #000000;
+            --medium-contrast: #374151;
+            --low-contrast: #9ca3af;
+            --bg-primary: #ffffff;
+            --bg-secondary: #f1f5f9;
+        }
+
+        /* --- Base & Theming with Color Psychology --- */
         body {
             font-family: 'Inter', sans-serif;
-            background-color: #f8fafc;
-            color: #475569;
+            background: linear-gradient(135deg, var(--light-neutral) 0%, #e2e8f0 100%);
+            color: var(--focus-slate);
             overflow-x: hidden;
             margin: 0 2rem;
+            transition: background-color 0.3s ease;
         }
         
         @media (min-width: 768px) {
@@ -42,14 +81,28 @@
             left: 0;
             width: 100%;
             height: 100%;
-            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2394a3b8' fill-opacity='0.04'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
+            background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%2394a3b8' fill-opacity='0.03'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E");
             z-index: -1;
         }
         
-        .section-title { @apply text-4xl md:text-5xl font-extrabold mb-4 text-center text-slate-800; }
-        .icon-bg { @apply w-16 h-16 rounded-full flex items-center justify-center mb-6; }
+        .section-title { 
+            @apply text-4xl md:text-5xl font-extrabold mb-4 text-center;
+            color: var(--contrast-dark);
+            text-shadow: 0 2px 4px rgba(0,0,0,0.1);
+        }
+        
+        .icon-bg { 
+            @apply w-16 h-16 rounded-full flex items-center justify-center mb-6;
+            box-shadow: 0 4px 12px rgba(0,0,0,0.15);
+            transition: transform 0.3s ease, box-shadow 0.3s ease;
+        }
+        
+        .icon-bg:hover {
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+        }
 
-        /* --- Animations --- */
+        /* --- Psychology-Based Color Animations --- */
         @property --angle { syntax: '<angle>'; initial-value: 0deg; inherits: false; }
         @keyframes rotate { to { --angle: 360deg; } }
         @keyframes pop { 0%, 100% { transform: scale(1); } 50% { transform: scale(1.2); } }
@@ -57,19 +110,219 @@
             0% { background-position: -50% 0; }
             100% { background-position: 150% 0; }
         }
+        
+        @keyframes pulse-confidence {
+            0%, 100% { 
+                box-shadow: 0 0 0 0 rgba(79, 70, 229, 0.4);
+                background-color: var(--confidence-indigo);
+            }
+            50% { 
+                box-shadow: 0 0 0 20px rgba(79, 70, 229, 0);
+                background-color: var(--wisdom-purple);
+            }
+        }
+        
+        @keyframes glow-success {
+            0%, 100% { box-shadow: 0 0 20px rgba(16, 185, 129, 0.3); }
+            50% { box-shadow: 0 0 30px rgba(16, 185, 129, 0.6); }
+        }
 
+        /* --- Enhanced Card System with Color Psychology --- */
         .animated-card-container {
-            position: relative; padding: 3px; overflow: hidden; border-radius: 1.2rem;
-            transition: transform 0.3s ease, box-shadow 0.3s ease;
+            position: relative; 
+            padding: 3px; 
+            overflow: hidden; 
+            border-radius: 1.2rem;
+            transition: all 0.4s cubic-bezier(0.4, 0, 0.2, 1);
             transform-style: preserve-3d;
         }
+        
         .animated-card-container::before {
-            content: ''; position: absolute; top: 0; left: 0; width: 100%; height: 100%;
-            background: conic-gradient(from var(--angle), var(--gradient-color-1, #6366f1) 0%, var(--gradient-color-1, #6366f1) 48%, transparent 48%, transparent 52%, var(--gradient-color-2, #818cf8) 52%, var(--gradient-color-2, #818cf8) 100%);
-            animation: rotate 5s linear infinite; z-index: 1; opacity: 0.9;
+            content: ''; 
+            position: absolute; 
+            top: 0; 
+            left: 0; 
+            width: 100%; 
+            height: 100%;
+            background: conic-gradient(
+                from var(--angle), 
+                var(--gradient-color-1, var(--confidence-indigo)) 0%, 
+                var(--gradient-color-1, var(--confidence-indigo)) 25%,
+                var(--gradient-color-2, var(--wisdom-purple)) 25%,
+                var(--gradient-color-2, var(--wisdom-purple)) 50%,
+                var(--gradient-color-1, var(--confidence-indigo)) 50%,
+                var(--gradient-color-1, var(--confidence-indigo)) 75%,
+                var(--gradient-color-2, var(--wisdom-purple)) 75%,
+                var(--gradient-color-2, var(--wisdom-purple)) 100%
+            );
+            animation: rotate 8s linear infinite; 
+            z-index: 1; 
+            opacity: 0.8;
+            filter: blur(1px);
         }
-        .animated-card-container:hover { box-shadow: 0 25px 50px -12px var(--shadow-color, rgba(0, 0, 0, 0.25)); }
-        .animated-card-content { position: relative; z-index: 2; background-color: var(--bg-color, #f1f5f9); border-radius: 1rem; }
+        
+        .animated-card-container:hover { 
+            transform: translateY(-8px) scale(1.02);
+            box-shadow: 0 25px 50px -12px var(--shadow-color, rgba(79, 70, 229, 0.25));
+        }
+        
+        .animated-card-container:hover::before {
+            opacity: 1;
+            filter: blur(0px);
+            animation-duration: 3s;
+        }
+        
+        .animated-card-content { 
+            position: relative; 
+            z-index: 2; 
+            background: linear-gradient(135deg, var(--bg-color, #f1f5f9) 0%, rgba(255,255,255,0.9) 100%);
+            border-radius: 1rem;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255,255,255,0.2);
+        }
+
+        /* --- Cognitive Model Color Schemes (Color Psychology Applied) --- */
+        
+        /* Mental Models - Blue (Trust & Reliability) */
+        .mental-models-theme {
+            --primary: var(--trust-blue);
+            --secondary: var(--confidence-indigo);
+            --accent: #dbeafe;
+            --text: #1e3a8a;
+        }
+        
+        /* Cognitive Load - Green (Growth & Balance) */
+        .cognitive-load-theme {
+            --primary: var(--growth-green);
+            --secondary: var(--nature-emerald);
+            --accent: #d1fae5;
+            --text: #064e3b;
+        }
+        
+        /* GOMS - Orange (Energy & Efficiency) */
+        .goms-theme {
+            --primary: var(--energy-orange);
+            --secondary: var(--joy-yellow);
+            --accent: #fed7aa;
+            --text: #9a3412;
+        }
+        
+        /* Fitts's Law - Cyan (Clarity & Precision) */
+        .fitts-theme {
+            --primary: var(--calm-cyan);
+            --secondary: var(--info-sky);
+            --accent: #cffafe;
+            --text: #164e63;
+        }
+        
+        /* Hick's Law - Red (Attention & Decision) */
+        .hicks-theme {
+            --primary: var(--warmth-red);
+            --secondary: var(--passion-rose);
+            --accent: #fecaca;
+            --text: #991b1b;
+        }
+        
+        /* Means-End - Teal (Balance & Goal Achievement) */
+        .means-end-theme {
+            --primary: var(--balance-teal);
+            --secondary: #14b8a6;
+            --accent: #ccfbf1;
+            --text: #134e4a;
+        }
+
+        /* --- Emotional State Colors --- */
+        .success-state {
+            background: linear-gradient(135deg, var(--success-emerald) 0%, var(--nature-emerald) 100%);
+            color: white;
+            animation: glow-success 2s ease-in-out infinite;
+        }
+        
+        .warning-state {
+            background: linear-gradient(135deg, var(--warning-amber) 0%, var(--joy-yellow) 100%);
+            color: var(--contrast-dark);
+        }
+        
+        .error-state {
+            background: linear-gradient(135deg, var(--error-red) 0%, var(--passion-rose) 100%);
+            color: white;
+        }
+        
+        .focus-state {
+            background: linear-gradient(135deg, var(--confidence-indigo) 0%, var(--wisdom-purple) 100%);
+            color: white;
+            animation: pulse-confidence 3s ease-in-out infinite;
+        }
+
+        /* --- Typography Color Psychology --- */
+        .text-trust { color: var(--trust-blue); }
+        .text-growth { color: var(--growth-green); }
+        .text-energy { color: var(--energy-orange); }
+        .text-wisdom { color: var(--wisdom-purple); }
+        .text-attention { color: var(--warmth-red); }
+        .text-calm { color: var(--calm-cyan); }
+        .text-balance { color: var(--balance-teal); }
+
+        /* --- Interactive Element Color Psychology --- */
+        .btn-trust {
+            background: linear-gradient(135deg, var(--trust-blue) 0%, var(--confidence-indigo) 100%);
+            color: white;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(37, 99, 235, 0.3);
+        }
+        
+        .btn-trust:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(37, 99, 235, 0.4);
+            background: linear-gradient(135deg, var(--confidence-indigo) 0%, var(--trust-blue) 100%);
+        }
+        
+        .btn-success {
+            background: linear-gradient(135deg, var(--growth-green) 0%, var(--nature-emerald) 100%);
+            color: white;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(5, 150, 105, 0.3);
+        }
+        
+        .btn-success:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(5, 150, 105, 0.4);
+        }
+        
+        .btn-energy {
+            background: linear-gradient(135deg, var(--energy-orange) 0%, var(--joy-yellow) 100%);
+            color: white;
+            border: none;
+            transition: all 0.3s ease;
+            box-shadow: 0 4px 15px rgba(234, 88, 12, 0.3);
+        }
+        
+        .btn-energy:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 8px 25px rgba(234, 88, 12, 0.4);
+        }
+
+        /* --- Progress & Achievement Colors --- */
+        .progress-bar {
+            background: linear-gradient(90deg, 
+                var(--trust-blue) 0%, 
+                var(--growth-green) 25%, 
+                var(--energy-orange) 50%, 
+                var(--calm-cyan) 75%, 
+                var(--wisdom-purple) 100%
+            );
+            transition: width 0.8s cubic-bezier(0.4, 0, 0.2, 1);
+            box-shadow: 0 2px 10px rgba(0,0,0,0.2);
+        }
+        
+        .achievement-badge {
+            background: linear-gradient(135deg, var(--luxury-violet) 0%, var(--wisdom-purple) 100%);
+            color: white;
+            animation: pulse-confidence 2s ease-in-out infinite;
+            box-shadow: 0 4px 15px rgba(139, 92, 246, 0.3);
+        }
 
         @keyframes fade-in-up { from { opacity: 0; transform: translateY(20px); } to { opacity: 1; transform: translateY(0); } }
         .fade-in-up { animation: fade-in-up 0.6s ease-out forwards; opacity: 0; }
@@ -77,19 +330,56 @@
         .pop-icon.visible { animation: pop 0.5s ease-out; }
         
         .gradient-text {
-            @apply bg-clip-text text-transparent bg-gradient-to-r from-indigo-500 via-purple-500 to-pink-500;
+            background: linear-gradient(135deg, 
+                var(--confidence-indigo) 0%, 
+                var(--wisdom-purple) 25%, 
+                var(--passion-rose) 50%, 
+                var(--energy-orange) 75%, 
+                var(--joy-yellow) 100%
+            );
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
             background-size: 300% auto;
             animation: shimmer 4s ease-in-out infinite;
             font-weight: 900;
         }
         
-        /* Enhanced Button Styles */
+        /* Enhanced Button Styles with Color Psychology */
         .btn-primary {
-            @apply bg-indigo-600 hover:bg-indigo-700 text-white font-bold py-3 px-6 rounded-xl transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl;
+            background: linear-gradient(135deg, var(--confidence-indigo) 0%, var(--wisdom-purple) 100%);
+            color: white;
+            font-weight: bold;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.75rem;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            transform: translateY(0);
+            box-shadow: 0 4px 15px rgba(79, 70, 229, 0.3);
+            border: none;
+        }
+        
+        .btn-primary:hover {
+            transform: translateY(-3px) scale(1.05);
+            box-shadow: 0 8px 25px rgba(79, 70, 229, 0.4);
+            background: linear-gradient(135deg, var(--wisdom-purple) 0%, var(--confidence-indigo) 100%);
         }
         
         .btn-secondary {
-            @apply bg-white/80 hover:bg-white text-indigo-600 font-bold py-3 px-6 rounded-xl transition-all duration-300 border-2 border-indigo-200 hover:border-indigo-300;
+            background: linear-gradient(135deg, rgba(255,255,255,0.9) 0%, rgba(241,245,249,0.9) 100%);
+            color: var(--confidence-indigo);
+            font-weight: bold;
+            padding: 0.75rem 1.5rem;
+            border-radius: 0.75rem;
+            transition: all 0.3s ease;
+            border: 2px solid var(--confidence-indigo);
+            backdrop-filter: blur(10px);
+        }
+        
+        .btn-secondary:hover {
+            background: var(--confidence-indigo);
+            color: white;
+            transform: translateY(-2px);
+            box-shadow: 0 8px 20px rgba(79, 70, 229, 0.3);
         }
         
         /* Smooth scroll behavior */
@@ -97,7 +387,127 @@
             scroll-behavior: smooth;
         }
         
-        /* Loading states for interactive elements */
+        /* Color-coded loading states */
+        .loading-trust {
+            background: linear-gradient(90deg, transparent, var(--trust-blue), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        .loading-success {
+            background: linear-gradient(90deg, transparent, var(--growth-green), transparent);
+            animation: shimmer 2s infinite;
+        }
+        
+        /* --- Navigation Color Psychology --- */
+        .gradient-text-nav {
+            background: linear-gradient(135deg, var(--confidence-indigo) 0%, var(--wisdom-purple) 100%);
+            background-clip: text;
+            -webkit-background-clip: text;
+            color: transparent;
+            font-weight: 900;
+        }
+        
+        .nav-link {
+            position: relative;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            padding: 0.5rem 1rem;
+            border-radius: 0.5rem;
+        }
+        
+        .nav-link:hover {
+            transform: translateY(-1px);
+        }
+        
+        .nav-underline {
+            position: absolute;
+            bottom: -2px;
+            left: 50%;
+            width: 0;
+            height: 2px;
+            border-radius: 1px;
+            transition: all 0.3s ease;
+            transform: translateX(-50%);
+        }
+        
+        .nav-link:hover .nav-underline {
+            width: 80%;
+        }
+        
+        /* Color-specific text classes */
+        .text-trust { color: var(--trust-blue); }
+        .text-growth { color: var(--growth-green); }
+        .text-energy { color: var(--energy-orange); }
+        .text-wisdom { color: var(--wisdom-purple); }
+        
+        .bg-trust-blue { background-color: var(--trust-blue); }
+        .bg-growth-green { background-color: var(--growth-green); }
+        .bg-energy-orange { background-color: var(--energy-orange); }
+        .bg-wisdom-purple { background-color: var(--wisdom-purple); }
+        
+        /* --- Hero Button Color Psychology --- */
+        .hero-btn-primary {
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.95) 100%);
+            color: var(--confidence-indigo);
+            border: 2px solid rgba(255,255,255,0.3);
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-btn-primary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, var(--confidence-indigo) 0%, var(--wisdom-purple) 100%);
+            transition: left 0.3s ease;
+            z-index: -1;
+        }
+        
+        .hero-btn-primary:hover {
+            color: white;
+            border-color: var(--confidence-indigo);
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(79, 70, 229, 0.4);
+        }
+        
+        .hero-btn-primary:hover::before {
+            left: 0;
+        }
+        
+        .hero-btn-secondary {
+            background: rgba(255,255,255,0.1);
+            border: 2px solid rgba(255,255,255,0.6);
+            color: white;
+            backdrop-filter: blur(10px);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .hero-btn-secondary::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            left: -100%;
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(135deg, rgba(255,255,255,0.95) 0%, rgba(248,250,252,0.95) 100%);
+            transition: left 0.3s ease;
+            z-index: -1;
+        }
+        
+        .hero-btn-secondary:hover {
+            color: var(--confidence-indigo);
+            border-color: white;
+            transform: translateY(-2px) scale(1.05);
+            box-shadow: 0 10px 30px rgba(255, 255, 255, 0.3);
+        }
+        
+        .hero-btn-secondary:hover::before {
+            left: 0;
+        }
         .loading {
             opacity: 0.6;
             pointer-events: none;
@@ -997,31 +1407,46 @@
 
     <div class="relative z-10">
         <!-- Header & Navigation -->
-        <header class="backdrop-blur-lg sticky top-0 z-50 shadow-lg border-b border-white/20" style="background-color: rgba(255, 255, 255, 0.95);">
+        <header class="backdrop-blur-lg sticky top-0 z-50 shadow-lg border-b border-white/20" style="background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.95) 100%);">
             <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
-                <a href="#" class="text-2xl font-bold text-slate-800 hover:text-indigo-600 transition-colors">🧠 Cognitive UX</a>
+                <a href="#" class="text-2xl font-bold text-slate-800 hover:text-indigo-600 transition-all duration-300 transform hover:scale-105">
+                    <span class="inline-block mr-2" style="filter: drop-shadow(0 2px 4px rgba(79, 70, 229, 0.3));">🧠</span>
+                    <span class="gradient-text-nav">Cognitive UX</span>
+                </a>
                 <div class="flex items-center space-x-6">
                     <div class="hidden md:flex space-x-6 items-center">
-                        <a href="#intro" class="text-slate-600 hover:text-indigo-600 transition-colors font-medium">Intro</a>
-                        <a href="#models" class="text-slate-600 hover:text-indigo-600 transition-colors font-medium">Key Models</a>
-                        <a href="#challenge" class="text-slate-600 hover:text-indigo-600 transition-colors font-medium">Interactive</a>
-                        <a href="#summary" class="text-slate-600 hover:text-indigo-600 transition-colors font-medium">Summary</a>
+                        <a href="#intro" class="nav-link text-trust font-medium relative group">
+                            <span>Intro</span>
+                            <span class="nav-underline bg-trust-blue"></span>
+                        </a>
+                        <a href="#models" class="nav-link text-growth font-medium relative group">
+                            <span>Key Models</span>
+                            <span class="nav-underline bg-growth-green"></span>
+                        </a>
+                        <a href="#challenge" class="nav-link text-energy font-medium relative group">
+                            <span>Interactive</span>
+                            <span class="nav-underline bg-energy-orange"></span>
+                        </a>
+                        <a href="#summary" class="nav-link text-wisdom font-medium relative group">
+                            <span>Summary</span>
+                            <span class="nav-underline bg-wisdom-purple"></span>
+                        </a>
                     </div>
                     <!-- Mobile Menu Button -->
-                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-slate-100 transition-colors">
-                        <svg class="w-6 h-6 text-slate-600" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+                    <button id="mobile-menu-btn" class="md:hidden p-2 rounded-lg hover:bg-gradient-to-r hover:from-indigo-50 hover:to-purple-50 transition-all duration-300 group">
+                        <svg class="w-6 h-6 text-slate-600 group-hover:text-indigo-600 transition-colors" fill="none" stroke="currentColor" viewBox="0 0 24 24">
                             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16M4 18h16"></path>
                         </svg>
                     </button>
                 </div>
             </nav>
             <!-- Mobile Menu -->
-            <div id="mobile-menu" class="hidden md:hidden bg-white/95 backdrop-blur-lg border-t border-slate-200">
+            <div id="mobile-menu" class="hidden md:hidden backdrop-blur-lg border-t border-white/20" style="background: linear-gradient(135deg, rgba(255, 255, 255, 0.95) 0%, rgba(248, 250, 252, 0.95) 100%);">
                 <div class="px-6 py-4 space-y-3">
-                    <a href="#intro" class="block text-slate-600 hover:text-indigo-600 transition-colors font-medium">Intro</a>
-                    <a href="#models" class="block text-slate-600 hover:text-indigo-600 transition-colors font-medium">Key Models</a>
-                    <a href="#challenge" class="block text-slate-600 hover:text-indigo-600 transition-colors font-medium">Interactive</a>
-                    <a href="#summary" class="block text-slate-600 hover:text-indigo-600 transition-colors font-medium">Summary</a>
+                    <a href="#intro" class="block text-trust hover:text-indigo-600 transition-all duration-300 font-medium p-2 rounded-lg hover:bg-gradient-to-r hover:from-blue-50 hover:to-indigo-50">Intro</a>
+                    <a href="#models" class="block text-growth hover:text-emerald-600 transition-all duration-300 font-medium p-2 rounded-lg hover:bg-gradient-to-r hover:from-green-50 hover:to-emerald-50">Key Models</a>
+                    <a href="#challenge" class="block text-energy hover:text-orange-600 transition-all duration-300 font-medium p-2 rounded-lg hover:bg-gradient-to-r hover:from-orange-50 hover:to-yellow-50">Interactive</a>
+                    <a href="#summary" class="block text-wisdom hover:text-purple-600 transition-all duration-300 font-medium p-2 rounded-lg hover:bg-gradient-to-r hover:from-purple-50 hover:to-violet-50">Summary</a>
                 </div>
             </div>
         </header>
@@ -1068,10 +1493,10 @@
                     <p class="text-xl md:text-2xl text-white font-bold mb-8 drop-shadow-lg">An Interactive Guide to Cognitive Models in UX</p>
                     <p class="text-lg text-gray-300 max-w-2xl mx-auto mb-8 drop-shadow-md">Explore how users think, learn, and interact with digital products through hands-on experiments and practical examples.</p>
                     <div class="flex flex-col sm:flex-row gap-4 justify-center items-center">
-                        <a href="#models" class="pulse-on-hover bg-white text-black hover:bg-gray-100 font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl glow">
+                        <a href="#models" class="hero-btn-primary pulse-on-hover font-bold py-3 px-8 rounded-full transition-all duration-300 transform hover:scale-105 shadow-lg hover:shadow-xl">
                             ✨ Start Learning
                         </a>
-                        <a href="#challenge" class="pulse-on-hover bg-transparent border-2 border-white text-white hover:bg-white hover:text-black font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl">
+                        <a href="#challenge" class="hero-btn-secondary pulse-on-hover font-bold py-3 px-8 rounded-full transition-all duration-300 shadow-lg hover:shadow-xl">
                             🎮 Try Interactive Games
                         </a>
                     </div>
@@ -1117,7 +1542,7 @@
             <div class="container mx-auto px-8 md:px-12">
                 <div class="text-center mb-16">
                     <h2 class="text-4xl md:text-5xl font-extrabold mb-6 text-slate-800">Key Cognitive Models & Frameworks <span class="pop-icon inline-block ml-2">🛠️</span></h2>
-                    <p class="text-xl text-slate-600 max-w-3xl mx-auto">Five essential cognitive models that every UX designer should understand and apply in their work.</p>
+                    <p class="text-xl text-slate-600 max-w-3xl mx-auto">Six essential cognitive models that every UX designer should understand and apply in their work.</p>
                 </div>
                 <div class="space-y-16 mt-12">
                     <!-- Model: Mental Models -->
@@ -1320,6 +1745,50 @@
                             </div>
                         </div>
                     </div>
+                    <!-- Model: Means-End -->
+                    <div class="grid md:grid-cols-2 gap-8 md:gap-12 items-center fade-in-up">
+                        <div class="order-2 md:order-1">
+                            <div class="bg-white/70 backdrop-blur-sm rounded-2xl p-6 shadow-lg border border-teal-100">
+                                <span class="inline-block bg-teal-100 text-teal-600 px-3 py-1 rounded-full text-sm font-semibold mb-4">MODEL 06</span>
+                                <h3 class="text-3xl font-bold mt-2 mb-4 text-slate-800">Means-End Chain</h3>
+                                <div class="text-center mb-4">
+                                    <div class="text-4xl mb-2">🎯 ➡️ 💡</div>
+                                    <p class="text-xl font-bold text-teal-600 mb-2">Goal → Steps → Outcome</p>
+                                </div>
+                                <p class="text-lg text-slate-600 leading-relaxed">Users work <strong class="text-teal-600">backwards from their goal</strong> to find the right actions.</p>
+                                <div class="mt-4 p-3 bg-teal-50 rounded-lg">
+                                    <p class="text-sm text-teal-800 font-semibold">💡 Example: "I want food" → "Order online" → "Open food app"</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="order-1 md:order-2 animated-card-container" style="--gradient-color-1: #14b8a6; --gradient-color-2: #0d9488; --shadow-color: rgba(20, 184, 166, 0.2);">
+                            <div class="animated-card-content p-6 flex items-center justify-center" style="--bg-color: #f0fdfa;">
+                                <div class="w-full max-w-sm bg-white rounded-xl shadow-lg p-6 border border-teal-200">
+                                    <h4 class="font-bold text-lg text-slate-800 mb-4">Goal: Get Food Delivered</h4>
+                                    <div class="space-y-3">
+                                        <div class="flex items-center space-x-3 p-2 bg-teal-50 rounded-lg">
+                                            <div class="w-8 h-8 bg-teal-600 text-white rounded-full flex items-center justify-center text-sm font-bold">3</div>
+                                            <span class="text-slate-700 font-medium">🍕 Food Delivered</span>
+                                        </div>
+                                        <div class="flex items-center justify-center">
+                                            <div class="text-teal-500">⬆️</div>
+                                        </div>
+                                        <div class="flex items-center space-x-3 p-2 bg-teal-50 rounded-lg">
+                                            <div class="w-8 h-8 bg-teal-500 text-white rounded-full flex items-center justify-center text-sm font-bold">2</div>
+                                            <span class="text-slate-700 font-medium">💳 Place Order</span>
+                                        </div>
+                                        <div class="flex items-center justify-center">
+                                            <div class="text-teal-500">⬆️</div>
+                                        </div>
+                                        <div class="flex items-center space-x-3 p-2 bg-teal-100 rounded-lg border-2 border-teal-300">
+                                            <div class="w-8 h-8 bg-teal-400 text-white rounded-full flex items-center justify-center text-sm font-bold">1</div>
+                                            <span class="text-slate-700 font-bold">📱 Open Food App</span>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
             </div>
         </section>
@@ -1337,7 +1806,7 @@
                         <div class="space-y-2">
                             <div class="flex justify-between items-center text-sm">
                                 <span class="text-slate-600">Completed:</span>
-                                <span id="progress-count" class="font-bold text-indigo-600">0/5</span>
+                                <span id="progress-count" class="font-bold text-indigo-600">0/6</span>
                             </div>
                             <div class="w-full bg-slate-200 rounded-full h-2">
                                 <div id="progress-bar" class="progress-bar w-0"></div>
@@ -1353,6 +1822,7 @@
                                 <span id="badge-goms" class="hidden bg-orange-100 text-orange-800 text-xs px-2 py-1 rounded-full">⚡ Efficiency Expert</span>
                                 <span id="badge-fitts" class="hidden bg-sky-100 text-sky-800 text-xs px-2 py-1 rounded-full">🎪 Target Pro</span>
                                 <span id="badge-hicks" class="hidden bg-red-100 text-red-800 text-xs px-2 py-1 rounded-full">🎲 Choice Champion</span>
+                                <span id="badge-means-end" class="hidden bg-teal-100 text-teal-800 text-xs px-2 py-1 rounded-full">🎯 Goal Planner</span>
                             </div>
                         </div>
                     </div>
@@ -1360,10 +1830,10 @@
                 
                 <div class="max-w-full mx-auto space-y-8 mt-12">
                     <!-- Mental Models Game -->
-                    <div class="animated-card-container" style="--gradient-color-1: #818cf8; --gradient-color-2: #4f46e5; --shadow-color: rgba(99, 102, 241, 0.2);">
-                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #eef2ff;">
-                            <h3 class="font-bold text-2xl text-slate-900 mb-3">Mental Models: Shopping Race</h3>
-                            <p class="text-lg text-slate-700 mb-4 font-medium">Goal: Add 1 item and checkout. Compare your time in a good vs. a broken UI.</p>
+                    <div class="animated-card-container mental-models-theme" style="--gradient-color-1: var(--trust-blue); --gradient-color-2: var(--confidence-indigo); --shadow-color: rgba(37, 99, 235, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #eff6ff;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--trust-blue);">🧠 Mental Models: Shopping Race</h3>
+                            <p class="text-lg mb-4 font-medium" style="color: var(--focus-slate);">Goal: Add 1 item and checkout. Compare your time in a good vs. a broken UI.</p>
                             <div class="grid md:grid-cols-2 gap-4 flex-grow">
                                 <div class="bg-white p-4 rounded-lg text-sm relative">
                                     <h4 class="font-bold mb-2 text-center">Correct Cart ✅</h4>
@@ -1377,7 +1847,7 @@
                                         <button data-task="add" class="w-full p-3 bg-indigo-500 text-white rounded">Add to Cart</button>
                                         <button data-task="checkout" class="w-full p-3 bg-slate-200 rounded disabled:opacity-50">Checkout</button>
                                     </div>
-                                    <button id="start-mm-correct" class="mt-3 w-full bg-indigo-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
+                                    <button id="start-mm-correct" class="mt-3 w-full btn-trust font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
                                     <p id="mm-correct-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
                                 </div>
                                 <div class="bg-white p-4 rounded-lg text-sm relative">
@@ -1392,7 +1862,7 @@
                                         <button data-task="add" class="w-full p-3 bg-indigo-500 text-white rounded">Aggregate</button>
                                         <button data-task="checkout" class="w-full p-3 bg-slate-200 rounded disabled:opacity-50">Finalize</button>
                                     </div>
-                                    <button id="start-mm-broken" class="mt-3 w-full bg-indigo-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
+                                    <button id="start-mm-broken" class="mt-3 w-full btn-trust font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
                                     <p id="mm-broken-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
                                 </div>
                             </div>
@@ -1400,10 +1870,10 @@
                     </div>
 
                     <!-- Cognitive Load Game -->
-                    <div class="animated-card-container" style="--gradient-color-1: #4ade80; --gradient-color-2: #16a34a; --shadow-color: rgba(34, 197, 94, 0.2);">
-                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #f0fdf4;">
-                            <h3 class="font-bold text-2xl text-slate-900 mb-3">Cognitive Load: Form Race</h3>
-                            <p class="text-lg text-slate-700 mb-4 font-medium">Which form is faster to complete?</p>
+                    <div class="animated-card-container cognitive-load-theme" style="--gradient-color-1: var(--growth-green); --gradient-color-2: var(--nature-emerald); --shadow-color: rgba(5, 150, 105, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #ecfdf5;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--growth-green);">⚡ Cognitive Load: Form Race</h3>
+                            <p class="text-lg mb-4 font-medium" style="color: var(--focus-slate);">Which form is faster to complete?</p>
                             <div class="grid md:grid-cols-2 gap-4 flex-grow">
                                 <div class="bg-white p-2 rounded-lg text-xs relative">
                                     <h4 class="font-bold mb-1 text-center text-sm text-slate-800">Complex Form</h4>
@@ -1419,7 +1889,7 @@
                                         <input type="text" placeholder="Phone" class="w-full p-1 mb-1 border rounded text-slate-800">
                                         <button id="cl-complex-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button>
                                     </div>
-                                    <button id="start-cl-complex" class="mt-2 w-full bg-green-600 text-white font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
+                                    <button id="start-cl-complex" class="mt-2 w-full btn-success font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
                                     <p id="cl-complex-result" class="font-bold text-center h-4 text-sm mt-1 text-slate-800"></p>
                                 </div>
                                 <div class="bg-white p-2 rounded-lg text-xs relative">
@@ -1435,7 +1905,7 @@
                                         <input type="text" placeholder="Email" class="w-full p-1 mb-1 border rounded text-slate-800">
                                         <button id="cl-simple-submit" class="w-full p-1 bg-slate-200 rounded font-semibold text-slate-700">Submit</button>
                                     </div>
-                                    <button id="start-cl-simple" class="mt-2 w-full bg-green-600 text-white font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
+                                    <button id="start-cl-simple" class="mt-2 w-full btn-success font-bold py-1 px-2 rounded-md text-sm pulse-on-hover">▶️ Start</button>
                                     <p id="cl-simple-result" class="font-bold text-center h-4 text-sm mt-1 text-slate-800"></p>
                                 </div>
                             </div>
@@ -1443,10 +1913,10 @@
                     </div>
 
                     <!-- GOMS Game -->
-                    <div class="animated-card-container" style="--gradient-color-1: #fbbf24; --gradient-color-2: #f97316; --shadow-color: rgba(249, 115, 22, 0.2);">
+                    <div class="animated-card-container goms-theme" style="--gradient-color-1: var(--energy-orange); --gradient-color-2: var(--joy-yellow); --shadow-color: rgba(234, 88, 12, 0.25);">
                         <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #fffbeb;">
-                            <h3 class="font-bold text-2xl text-slate-900 mb-3">GOMS: Efficiency Expert</h3>
-                            <p class="text-lg text-slate-700 mb-4">Goal: Post a Photo. Click through both flows to see which is faster.</p>
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--energy-orange);">🚀 GOMS: Efficiency Expert</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Goal: Post a Photo. Click through both flows to see which is faster.</p>
                             <div class="grid md:grid-cols-2 gap-4 flex-grow text-sm">
                                 <div id="goms-flow-a" class="bg-white p-2 rounded-lg relative">
                                     <h4 class="font-bold mb-2 text-center text-slate-800">Flow A</h4>
@@ -1484,10 +1954,10 @@
                     </div>
 
                     <!-- Fitts's Law Challenge -->
-                    <div class="animated-card-container" style="--gradient-color-1: #38bdf8; --gradient-color-2: #0ea5e9; --shadow-color: rgba(56, 189, 248, 0.2);">
+                    <div class="animated-card-container fitts-theme" style="--gradient-color-1: var(--calm-cyan); --gradient-color-2: var(--info-sky); --shadow-color: rgba(8, 145, 178, 0.25);">
                         <div class="animated-card-content p-6 min-h-[450px] flex flex-col" style="--bg-color: #ecfeff;">
-                            <h3 class="font-bold text-2xl text-slate-900 mb-3">Fitts's Law: Target Practice</h3>
-                            <p class="text-lg text-slate-700 mb-4">Compare your time hitting small vs. large targets.</p>
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--calm-cyan);">🎯 Fitts's Law: Target Practice</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Compare your time hitting small vs. large targets.</p>
                             <div class="grid grid-cols-2 gap-4 flex-grow">
                                 <div class="relative">
                                     <h4 class="font-bold text-slate-800 mb-2 text-center">Small Targets</h4>
@@ -1522,10 +1992,10 @@
                     </div>
 
                     <!-- Hick's Law Challenge -->
-                    <div class="animated-card-container" style="--gradient-color-1: #f87171; --gradient-color-2: #ef4444; --shadow-color: rgba(248, 113, 113, 0.2);">
+                    <div class="animated-card-container hicks-theme" style="--gradient-color-1: var(--warmth-red); --gradient-color-2: var(--passion-rose); --shadow-color: rgba(220, 38, 38, 0.25);">
                         <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #fef2f2;">
-                            <h3 class="font-bold text-2xl text-slate-900 mb-3">Hick's Law: Find Biryani</h3>
-                            <p class="text-lg text-slate-700 mb-4">Find "Biryani" in both lists.</p>
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--warmth-red);">⚡ Hick's Law: Find Biryani</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Find "Biryani" in both lists.</p>
                             <div id="hicks-container" class="grid grid-cols-2 gap-4 flex-grow">
                                 <div class="relative">
                                     <h4 class="font-bold text-slate-800 mb-2 text-center">Complex</h4>
@@ -1558,11 +2028,53 @@
                             </div>
                         </div>
                     </div>
+
+                    <!-- Means-End Challenge -->
+                    <div class="animated-card-container means-end-theme" style="--gradient-color-1: var(--balance-teal); --gradient-color-2: #14b8a6; --shadow-color: rgba(13, 148, 136, 0.25);">
+                        <div class="animated-card-content p-6 min-h-[400px] flex flex-col" style="--bg-color: #f0fdfa;">
+                            <h3 class="font-bold text-2xl mb-3" style="color: var(--balance-teal);">🎯 Means-End: Goal Planning</h3>
+                            <p class="text-lg mb-4" style="color: var(--focus-slate);">Goal: Order Food. Choose the logical sequence of steps.</p>
+                            <div class="grid md:grid-cols-2 gap-4 flex-grow">
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Wrong Sequence ❌</h4>
+                                    <div id="me-wrong-sequence" class="opacity-50 pointer-events-none space-y-2 relative">
+                                        <div class="absolute inset-0 bg-teal-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">👆</div>
+                                                <p class="text-sm font-semibold text-teal-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <button data-step="1" class="me-wrong-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">1. Enter Payment Info</button>
+                                        <button data-step="2" class="me-wrong-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">2. Open Food App</button>
+                                        <button data-step="3" class="me-wrong-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">3. Choose Restaurant</button>
+                                    </div>
+                                    <button id="start-me-wrong" class="mt-3 w-full bg-teal-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
+                                    <p id="me-wrong-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                                <div class="bg-white p-4 rounded-lg text-sm relative">
+                                    <h4 class="font-bold mb-2 text-center text-slate-800">Correct Sequence ✅</h4>
+                                    <div id="me-correct-sequence" class="opacity-50 pointer-events-none space-y-2 relative">
+                                        <div class="absolute inset-0 bg-teal-100/50 rounded-lg flex items-center justify-center z-10">
+                                            <div class="text-center">
+                                                <div class="text-2xl mb-2">👆</div>
+                                                <p class="text-sm font-semibold text-teal-700">Click Start below!</p>
+                                            </div>
+                                        </div>
+                                        <button data-step="1" class="me-correct-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">1. Open Food App</button>
+                                        <button data-step="2" class="me-correct-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">2. Choose Restaurant</button>
+                                        <button data-step="3" class="me-correct-step w-full p-2 bg-slate-200 rounded disabled:opacity-50 text-slate-700 font-medium">3. Enter Payment Info</button>
+                                    </div>
+                                    <button id="start-me-correct" class="mt-3 w-full bg-teal-600 text-white font-bold py-2 px-3 rounded-md text-sm pulse-on-hover">▶️ Start Game</button>
+                                    <p id="me-correct-result" class="font-semibold text-center h-5 text-sm mt-2"></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
                 </div>
                 
                 <!-- Performance Summary -->
                 <div class="mt-12 max-w-4xl mx-auto">
-                    <div class="bg-gradient-to-r from-indigo-500 to-purple-600 rounded-2xl p-8 text-white text-center shadow-2xl">
+                    <div class="focus-state rounded-2xl p-8 text-white text-center shadow-2xl">
                         <h3 class="text-2xl font-bold mb-6">🏆 Your Performance Summary</h3>
                         <div id="performance-summary" class="text-lg">
                             <p class="text-indigo-100">Complete all challenges to see your personalized insights!</p>
@@ -1609,6 +2121,10 @@
                                             <div class="flex items-center justify-center">
                                                 <span class="text-green-500 mr-2">✅</span>
                                                 <span class="font-medium">Hick's Law Experiment</span>
+                                            </div>
+                                            <div class="flex items-center justify-center">
+                                                <span class="text-green-500 mr-2">✅</span>
+                                                <span class="font-medium">Means-End Goal Planning</span>
                                             </div>
                                         </div>
                                     </div>
@@ -1658,6 +2174,9 @@
                                 <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">GOMS</td><td class="p-4 md:p-6">Breaks down task complexity to improve efficiency.</td></tr>
                                 <tr class="border-b border-slate-200"><td class="p-4 md:p-6 font-semibold text-slate-800">Fitts’s Law</td><td class="p-4 md:p-6">Helps optimize target size and distance.</td></tr>
                                 <tr><td class="p-4 md:p-6 font-semibold text-slate-800">Hick’s Law</td><td class="p-4 md:p-6">Justifies limiting choices to speed up decisions.</td></tr>
+                            </tbody>
+                            <tbody class="text-slate-600">
+                                <tr><td class="p-4 md:p-6 font-semibold text-slate-800">Means-End Chain</td><td class="p-4 md:p-6">Helps users work backwards from goals to find logical steps.</td></tr>
                             </tbody>
                         </table>
                     </div>
@@ -1732,7 +2251,8 @@
             cognitiveLoad: { complex: null, simple: null },
             goms: { flowA: null, flowB: null },
             fitts: { small: null, large: null },
-            hicks: { complex: null, simple: null }
+            hicks: { complex: null, simple: null },
+            meansEnd: { wrong: null, correct: null }
         };
         
         let completedChallenges = new Set();
@@ -1741,7 +2261,7 @@
             const progressCount = document.getElementById('progress-count');
             const progressBar = document.getElementById('progress-bar');
             const completed = completedChallenges.size;
-            const total = 5;
+            const total = 6;
             
             progressCount.textContent = `${completed}/${total}`;
             progressBar.style.width = `${(completed / total) * 100}%`;
@@ -1757,7 +2277,9 @@
                 'fitts-small': 'badge-fitts',
                 'fitts-large': 'badge-fitts',
                 'hicks-complex': 'badge-hicks',
-                'hicks-simple': 'badge-hicks'
+                'hicks-simple': 'badge-hicks',
+                'means-end-wrong': 'badge-means-end',
+                'means-end-correct': 'badge-means-end'
             };
             
             completedChallenges.forEach(challenge => {
@@ -2380,6 +2902,104 @@
         document.getElementById('start-simple').addEventListener('click', (e) => startHicksTimer(simpleList, document.getElementById('simple-result'), e.target));
 
         setupHicks();
+
+        // Means-End Game
+        function setupMeansEndGame(containerId, startBtnId, resultId, isCorrect) {
+            const container = document.getElementById(containerId);
+            const startBtn = document.getElementById(startBtnId);
+            const resultEl = document.getElementById(resultId);
+            const steps = container.querySelectorAll('button[data-step]');
+            let currentStep = 0;
+            let startTime;
+
+            function resetGame() {
+                currentStep = 0;
+                steps.forEach(s => { 
+                    s.disabled = true; 
+                    s.classList.remove('bg-green-200'); 
+                });
+                container.classList.add('opacity-50', 'pointer-events-none');
+                
+                // Show the overlay instructions again
+                const overlay = container.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'flex';
+                }
+                
+                resultEl.textContent = '';
+                resultEl.style.color = 'inherit';
+                startBtn.disabled = false;
+                startBtn.style.display = 'block';
+            }
+
+            startBtn.addEventListener('click', () => {
+                steps.forEach(s => { s.disabled = true; s.classList.remove('bg-green-200'); });
+                currentStep = 0;
+                container.classList.remove('opacity-50', 'pointer-events-none');
+                
+                // Hide the overlay instructions
+                const overlay = container.querySelector('.absolute.inset-0');
+                if (overlay) {
+                    overlay.style.display = 'none';
+                }
+                
+                resultEl.textContent = 'Follow the logical sequence...';
+                resultEl.style.color = 'inherit';
+                startBtn.style.display = 'none';
+                startTime = performance.now();
+                
+                // Enable first step
+                if (steps.length > 0) {
+                    steps[0].disabled = false;
+                }
+            });
+
+            steps.forEach((step, index) => {
+                step.addEventListener('click', () => {
+                    if (parseInt(step.dataset.step) - 1 === currentStep) {
+                        step.disabled = true;
+                        step.classList.add('bg-green-200');
+                        currentStep++;
+                        
+                        if (currentStep < steps.length) {
+                            steps[currentStep].disabled = false;
+                        } else {
+                            const timeTaken = ((performance.now() - startTime) / 1000).toFixed(2);
+                            if (isCorrect) {
+                                resultEl.textContent = `Perfect sequence! ${timeTaken}s`;
+                                resultEl.style.color = 'green';
+                            } else {
+                                resultEl.textContent = `Wrong sequence! ${timeTaken}s`;
+                                resultEl.style.color = 'orange';
+                            }
+                            
+                            // Save performance data
+                            if (containerId === 'me-wrong-sequence') {
+                                performanceData.meansEnd.wrong = parseFloat(timeTaken);
+                                completedChallenges.add('means-end-wrong');
+                            } else if (containerId === 'me-correct-sequence') {
+                                performanceData.meansEnd.correct = parseFloat(timeTaken);
+                                completedChallenges.add('means-end-correct');
+                            }
+                            updatePerformanceSummary();
+                            updateProgress();
+                            
+                            setTimeout(resetGame, 3000);
+                        }
+                    } else {
+                        resultEl.textContent = 'Wrong order! Try again.';
+                        resultEl.style.color = 'red';
+                        setTimeout(resetGame, 2000);
+                    }
+                });
+            });
+
+            // Initialize in reset state
+            resetGame();
+        }
+        
+        setupMeansEndGame('me-wrong-sequence', 'start-me-wrong', 'me-wrong-result', false);
+        setupMeansEndGame('me-correct-sequence', 'start-me-correct', 'me-correct-result', true);
         
         // --- Enhanced Accessibility Features ---
         
@@ -2570,7 +3190,7 @@
   "@context": "https://schema.org",
   "@type": "LearningResource",
   "name": "Cognitive Models in UX: Interactive Guide",
-  "description": "Learn about cognitive models in UX design through interactive challenges and hands-on experiments",
+  "description": "Learn about cognitive models in UX design through interactive challenges and hands-on experiments with color psychology principles",
   "educationalLevel": "Intermediate",
   "learningResourceType": "Interactive Tutorial",
   "interactivityType": "active",
@@ -2579,7 +3199,18 @@
     "Cognitive Load Theory", 
     "GOMS Analysis",
     "Fitts's Law",
-    "Hick's Law"
+    "Hick's Law",
+    "Means-End Chain",
+    "Color Psychology in UX",
+    "Emotional Design Principles"
+  ],
+  "keywords": [
+    "UX Design",
+    "Cognitive Psychology", 
+    "Color Theory",
+    "Interactive Learning",
+    "User Experience",
+    "Design Psychology"
   ]
 }
 </script>
